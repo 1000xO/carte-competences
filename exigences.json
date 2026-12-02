@@ -106,7 +106,11 @@
         "kw": [
           "microeconomi",
           "economie de marche",
-          "principes de l'economie"
+          "principes de l'economie",
+          "micro et macroeconomie",
+          "offre et la demande",
+          "offre et demande",
+          "elasticite"
         ],
         "partout": true
       },
@@ -571,7 +575,9 @@
         "kw": [
           "kdd",
           "knowledge discovery",
-          "data mining"
+          "data mining",
+          "decouverte de connaissances",
+          "extraction de connaissances"
         ],
         "partout": true
       },
@@ -628,7 +634,8 @@
       {
         "t": "Données non structurées (sentiment analysis, topic modeling)",
         "kw": [
-          "sentiment",
+          "sentiment analysis",
+          "analyse de sentiment",
           "topic model",
           "non structur",
           "unstructured",

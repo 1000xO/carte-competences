@@ -919,7 +919,7 @@ function renderNiveaux(cid) {
     const items = (EXIG[cid] || {})[nv.num] || [];
     const comptables = items.filter(i => i.etat !== 'preuve');
     const faits = comptables.filter(i => i.etat === 'couvert').length;
-    const lignes = items.map(i => `<li><span class="mark ${i.etat}">${MARKS[i.etat]}</span><span>${esc(i.t)}${i.exige ? '<span class="tag">exigé</span>' : ''}${i.etat === 'preuve' ? ' <span class="hint">à prouver soi-même, ne se voit pas dans un titre</span>' : ''}</span>${i.res.length ? `<span class="refs">${i.res.slice(0, 5).map(ref).join('')}${i.res.length > 5 ? `<span class="hint">+ ${i.res.length - 5} autres</span>` : ''}</span>` : ''}</li>`).join('');
+    const lignes = items.map(i => `<li><span class="mark ${i.etat}">${MARKS[i.etat]}</span><span>${esc(i.t)}${i.exige ? '<span class="tag">exigé</span>' : ''}${i.etat === 'preuve' ? ' <span class="hint">à prouver soi-même, ne se voit pas dans une fiche</span>' : ''}</span>${i.res.length ? `<span class="refs">${i.res.slice(0, 5).map(ref).join('')}${i.res.length > 5 ? `<span class="hint">+ ${i.res.length - 5} autres</span>` : ''}</span>` : ''}</li>`).join('');
     const nb = nbVise(cid, nv.num);
     // Critères des niveaux visés (criteres.json), chacun dépliable avec les ressources qui en parlent
     const crits = nb ? ((DATA.criteres || {})[cid] || {})[nv.num] || [] : [];

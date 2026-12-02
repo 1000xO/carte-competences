@@ -205,7 +205,6 @@ def construire():
     roadmap = json.loads(fichier_rm.read_text(encoding="utf-8")).get("elements", []) if fichier_rm.exists() else []
 
     niveaux = lire_niveaux()
-    exigences = cocher(ressources)
     # Combien de personnes visent chaque niveau (niveaux-vises.json, totaux seulement, sans noms)
     fichier_vises = ICI / "niveaux-vises.json"
     vises = json.loads(fichier_vises.read_text(encoding="utf-8")) if fichier_vises.exists() else {}
@@ -232,6 +231,8 @@ def construire():
             texte = resumes.get(f"{s[:8]}-{s[8:12]}-{s[12:16]}-{s[16:20]}-{s[20:]}", "").strip()
             if texte:
                 r["s"] = texte
+    # Onglet « Trous » : titre, contenu de la fiche, fichiers joints et résumé (avant : titres seulement)
+    exigences = cocher(ressources, {r["id"]: sans_accents(bruts.get(r["id"], "") + " " + r.get("s", "")) + " " + fichiers.get(r["id"], {}).get("mots", "") for r in ressources})
     fichier_syn = ICI / "synonymes.json"
     synonymes = json.loads(fichier_syn.read_text(encoding="utf-8")).get("groupes", []) if fichier_syn.exists() else []
     return {"competences": competences, "ressources": ressources, "export": export, "sousCompetences": sous,
@@ -369,7 +370,7 @@ def cherche(mot, titre):
     return re.search(motif, sans_accents(titre)) is not None
 
 
-def cocher(ressources):
+def cocher(ressources, contenus):
     """Pour chaque élément de théorie exigé (exigences.json), les ressources de l'équipe qui le couvrent.
 
     État : couvert (au moins une ressource validée), encours (seulement des ressources pas encore validées),
@@ -396,7 +397,12 @@ def cocher(ressources):
                         if el.get("type"):
                             ok = dans_comp and r["type"] == el["type"]
                         else:
-                            ok = (dans_comp or el.get("partout")) and any(cherche(k, r["titre"]) for k in el.get("kw", []))
+                            # Même règle que les critères : un mot-clé dans le titre, ou le contenu qui en parle
+                            # au moins 2 fois (ressource de la compétence) ou 5 fois (« partout », autre compétence)
+                            kw = el.get("kw", [])
+                            titre = any(cherche(k, r["titre"]) for k in kw)
+                            n = sum(compte(k, contenus.get(r["id"], "")) for k in kw if len(k) > 3)
+                            ok = (dans_comp or el.get("partout")) and (titre or n >= (2 if dans_comp else 5))
                         if ok:
                             trouvees.append(r)
                     trouvees.sort(key=lambda r: (not r["valide"], r["titre"]))
