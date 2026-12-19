@@ -268,3 +268,11 @@ Même jour, roadmap : « Mise à jour automatique chaque lundi » passe en fait,
 ## 2026-11-10, emplacement pour Microsoft Clarity
 
 Quoi : `template.html` a un emplacement `<!--CLARITY-->` ; `build.py` y place le script de Clarity si `clarity.txt` contient l'identifiant du projet, sinon il le retire. Pourquoi : Léon veut voir comment le site est utilisé (clics, visites). Même jour : projet Clarity créé par Léon (identifiant zbhwnw88bz dans clarity.txt), site reconstruit et publié sur GitHub et Vercel, sans mention sur le site (choix de Léon). Statut : en ligne.
+
+## 2026-12-02, onglet « Trous » : recherche dans le contenu des fiches
+
+Quoi : l'onglet « Trous » ne cherchait les mots-clés que dans les titres des ressources. Il cherche maintenant aussi dans le texte de la fiche, les fichiers joints et le résumé, avec la même règle que les critères (mot-clé dans le titre, ou au moins 2 mentions dans une ressource de la compétence, 5 sinon). Mots-clés ajoutés pour la microéconomie (« offre et demande », « élasticité », « micro et macroéconomie ») et le KDD (« découverte de connaissances ») ; « sentiment » remplacé par « sentiment analysis » pour ne plus attraper la communication non violente. Sujets vides : de 26 à 8. Pourquoi : retour de Lionel, la fiscalité (LI Comptabilité financière 1, SF Comptabilité), le customer journey, Belbin, l'analyse univariée et bivariée, le KDD, la microéconomie, les normes APA et l'IA générative étaient marqués non couverts alors que les fiches en parlent. Statut : en ligne (GitHub et Vercel).
+
+## 2026-12-19, mise à jour à la main depuis Notion
+
+Quoi : relecture des bases Notion et reconstruction du site, hors de la mise à jour automatique du lundi. 182 LI, 124 AR et 29 SF reliées aux 14 compétences. Depuis le 14.12 : 2 LI ajoutées (Everybody Lies, Seth Stephens-Davidowitz ; The Effective Executive, Peter F. Drucker), la fiche Effectuation renommée. Pourquoi : Léon met le site à jour pour qu'il serve au portfolio (SD du 17.12). Statut : en ligne (GitHub et Vercel).
