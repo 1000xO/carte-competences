@@ -1272,12 +1272,10 @@ function panneauComp(i) {
     if (appuis.length) {
       h += `<div class="moi-appui"><h4>Avec un appui de l'équipe · ${appuis.length}</h4><ul>`;
       h += appuis.map(x => {
-        const lignes = x.valid.map(r => {
-          const auteurs = (r.personnes || []).filter(Boolean);
-          const txt = auteurs.length ? 'par ' + auteurs.map(q => q === MOI.p.nomSite ? `${esc(q)} (son travail)` : esc(q)).join(', ') : 'auteur non renseigné';
-          return `<div>${chipRes(r)}<span class="auteur${auteurs.length === 1 && auteurs[0] === MOI.p.nomSite ? ' toi' : ''}">${txt}</span></div>`;
-        }).join('');
-        return `<li><span class="mark couvert">✓</span><span>${esc(x.t)} <span class="hint">(niveau ${x.n})</span></span><span class="par-qui">${lignes}</span></li>`;
+        // Affichage d'avant (lectures côte à côte, puis « Demande à »), mais tous les auteurs sont cités, plus de coupe à 2 noms
+        const qui = [...new Set(x.valid.flatMap(r => r.personnes || []).filter(q => q && q !== MOI.p.nomSite))];
+        const liste = qui.length > 1 ? qui.slice(0, -1).map(esc).join(', ') + ' ou ' + esc(qui[qui.length - 1]) : qui.map(esc).join('');
+        return `<li><span class="mark couvert">✓</span><span>${esc(x.t)}</span><span class="refs">${x.valid.map(chipRes).join('')}</span>${qui.length ? `<span class="qui-demander">Demande à ${liste}</span>` : ''}</li>`;
       }).join('');
       h += '</ul></div>';
     }

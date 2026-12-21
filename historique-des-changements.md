@@ -307,3 +307,7 @@ Quoi : 29 ressources validées n'étaient rangées dans aucune branche (les arbr
 ## 2026-12-21, rapports : les manques d'abord, chaque lecture avec son auteur
 
 Quoi : dans l'onglet « Rapports », l'accueil commence par un encadré orange « À combler » (nombre de critères des niveaux à franchir sans aucune LI ni AR validée de l'équipe, plus la théorie demandée non lue, compétence par compétence). Dans le détail d'une compétence, les critères manquants passent en tête dans le même encadré, puis « Avec un appui de l'équipe ». Chaque ressource est maintenant suivie de ses auteurs (« par … »), et toutes les ressources d'un critère sont montrées : avant, la page coupait à 3 ressources et à 2 noms (« Demande à X ou Y »), d'où 3 lectures de 3 personnes avec seulement 2 noms cités. Pourquoi : retours reçus par Léon sur le rapport. Statut : en ligne le 21.12 (GitHub et Vercel), avec les changements du 19 et du 20.12 restés en local jusque-là (pages personnelles, liens lus, branches complétées).
+
+## 2026-12-21, rapports : retour à l'affichage des noms d'avant
+
+Quoi : à la demande de Léon, les lectures d'un critère couvert reprennent leur présentation d'avant (côte à côte, puis « Demande à … »), sans la ligne « par … » sous chaque lecture ni le « (niveau n) ». La correction reste : toutes les lectures sont montrées et tous leurs auteurs sont cités dans « Demande à » (plus de coupe à 2 noms). Les manques en tête (encadrés « À combler ») sont gardés. Statut : en ligne (GitHub et Vercel).
