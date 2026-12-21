@@ -214,6 +214,19 @@ def construire():
     fichiers = lire_fichiers(ressources)
     # Pour les critères : texte de la fiche + mots des fichiers joints (supports de SF, rendus de LI)
     criteres = rattacher_criteres(ressources, {r["id"]: sans_accents(bruts.get(r["id"], "")) + " " + fichiers.get(r["id"], {}).get("mots", "") for r in ressources})
+    # Liens lus : quand liens-lus.json existe (fiches lues une à une par Claude, 19.12.2026), il remplace
+    # les liens trouvés par mots-clés, critère par critère. Les ressources inconnues sont ignorées.
+    fichier_lus = ICI / "liens-lus.json"
+    if fichier_lus.exists():
+        lus = json.loads(fichier_lus.read_text(encoding="utf-8"))
+        connus = {r["id"] for r in ressources}
+        for cid, par_niv in criteres.items():
+            for niv, liste in par_niv.items():
+                l2 = lus.get(cid, {}).get(niv)
+                if l2 and len(l2) == len(liste):
+                    for cr, ids in zip(liste, l2):
+                        cr["res"] = [i for i in ids if i in connus]
+                        cr["lu"] = True
     for r in ressources:
         # Le texte de la fiche, pour la recherche du site (« Gantt » trouvé même s'il n'est pas dans le titre, avec l'extrait)
         r["c"] = bruts.get(r["id"], "")
@@ -235,7 +248,13 @@ def construire():
     exigences = cocher(ressources, {r["id"]: sans_accents(bruts.get(r["id"], "") + " " + r.get("s", "")) + " " + fichiers.get(r["id"], {}).get("mots", "") for r in ressources})
     fichier_syn = ICI / "synonymes.json"
     synonymes = json.loads(fichier_syn.read_text(encoding="utf-8")).get("groupes", []) if fichier_syn.exists() else []
-    return {"competences": competences, "ressources": ressources, "export": export, "sousCompetences": sous,
+    # Pages personnelles : entrées chiffrées par perso.py, lisibles seulement avec le lien de chacun
+    fichier_perso = ICI / "perso.json"
+    perso = json.loads(fichier_perso.read_text(encoding="utf-8")) if fichier_perso.exists() else []
+    # Moyenne des niveaux de départ de l'équipe par compétence (totaux seulement, sans noms)
+    fichier_eq = ICI / "equipe-depart.json"
+    equipe = json.loads(fichier_eq.read_text(encoding="utf-8")) if fichier_eq.exists() else []
+    return {"equipeDepart": equipe, "perso": perso, "competences": competences, "ressources": ressources, "export": export, "sousCompetences": sous,
             "niveaux": niveaux, "exigences": exigences, "roadmap": roadmap, "vises": vises,
             "criteres": criteres, "synonymes": synonymes, "arbres": lire_arbres(ressources)}
 

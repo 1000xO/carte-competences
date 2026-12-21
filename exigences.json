@@ -655,7 +655,8 @@
           "lci",
           "journal d'apprentissage"
         ],
-        "partout": true
+        "partout": true,
+        "preuve": true
       },
       {
         "t": "Bases du dialogue et du feedback",
@@ -705,7 +706,8 @@
           "learning contract d'equipe",
           "lce"
         ],
-        "partout": true
+        "partout": true,
+        "preuve": true
       }
     ],
     "4": [

@@ -1,5 +1,5 @@
 {
- "_lisezmoi": "Les arbres de compétence : pour chaque compétence, ses branches (4 à 8). n = nom, d = description, niv = niveaux du référentiel (1 à 5) où la branche apparaît, hors = branche hors référentiel, r = les ressources rangées dans la branche (un morceau du titre exact, sans souci de majuscules ni d'accents). Les branches couvrent tout le référentiel, du niveau 1 au niveau 5. Une branche hors référentiel (hors: true) n'existe que si des ressources de la compétence n'entrent dans aucune branche du référentiel (règle de Léon du 2026-11-07). Version du 2026-11-07 : compétences 1, 4, 6, 9, 11 et 14 à partir des arbres des responsables, complétés et corrigés par Claude ; les 8 autres faites par Claude sur la même méthode (voir ../arbres/arbres-finaux.md). Après modification, relancer python build.py.",
+ "_lisezmoi": "Les arbres de compétence : pour chaque compétence, ses branches (4 à 8). n = nom, d = description, niv = niveaux du référentiel (1 à 5) où la branche apparaît, hors = branche hors référentiel, r = les ressources rangées dans la branche (un morceau du titre exact, sans souci de majuscules ni d'accents). Les branches couvrent tout le référentiel, du niveau 1 au niveau 5. Une branche hors référentiel (hors: true) n'existe que si des ressources de la compétence n'entrent dans aucune branche du référentiel (règle de Léon du 2026-11-07). Version du 2026-11-07 : compétences 1, 4, 6, 9, 11 et 14 à partir des arbres des responsables, complétés et corrigés par Claude ; les 8 autres faites par Claude sur la même méthode (voir ../arbres/arbres-finaux.md). Après modification, relancer python build.py. Mise à jour du 2026-12-19 : les 29 ressources validées depuis le 07.11 (hors des arbres) rangées par Claude après lecture des fiches.",
  "C01": [
   {
    "n": "Méthodes de recherche",
@@ -75,7 +75,8 @@
     4
    ],
    "r": [
-    "Co-Intelligence"
+    "Co-Intelligence",
+    "comprendre ce que je rend"
    ]
   },
   {
@@ -87,7 +88,8 @@
    ],
    "r": [
     "Droit de l'intelligence artificielle",
-    "La protection des données personnelles"
+    "La protection des données personnelles",
+    "propriete intellectuelle. precis"
    ]
   },
   {
@@ -118,7 +120,8 @@
     "L'intelligence artificielle : moteur de la transition",
     "L'impact de l'IA et la digitalisation",
     "L'intelligence artificielle à travers les trois piliers",
-    "Le Hack VS a-t-il servi"
+    "innovating without betraying the terroir",
+    "hack vs: did it"
    ]
   },
   {
@@ -140,7 +143,9 @@
     "Investing in AI for an accounting product",
     "Comment un projet créatif peut-il construire un modèle économique",
     "Comprendre avant d'entreprendre",
-    "Integrated Marketing Communications"
+    "Integrated Marketing Communications",
+    "how much should a student party cost",
+    "boules boosty"
    ]
   },
   {
@@ -154,7 +159,8 @@
     "Globalisation and sustainability",
     "Quel est le coût réel et l'impact carbone",
     "What Finland taught me",
-    "Quelle est l'influence du contexte économique"
+    "Quelle est l'influence du contexte économique",
+    "fournisseur de t-shirts"
    ]
   },
   {
@@ -167,7 +173,10 @@
     "La monnaie et ses mécanismes",
     "Quand la BNS bouge",
     "Quand la BNS entre dans mon budget",
-    "SF Economie|2026-11-03"
+    "SF Economie|2026-11-03",
+    "argentine de milei",
+    "revision du pib",
+    "why did i stop buying bitcoin"
    ]
   },
   {
@@ -192,7 +201,6 @@
    ],
    "r": [
     "Let's Make a Change",
-    "Comment anticiper le gaspillage alimentaire",
     "Comment choisir un mode de livraison",
     "Comment un projet alimentaire peut-il réduire",
     "Comment notre plateforme immobilière",
@@ -201,7 +209,9 @@
     "Le coût caché du remplacement",
     "Peut-on revendiquer un impact durable",
     "SF Economie et durabilité",
-    "SF économie et durabilité 2"
+    "SF économie et durabilité 2",
+    "innovating without betraying the terroir",
+    "boules boosty"
    ]
   },
   {
@@ -221,7 +231,11 @@
     "10 Leçons iconoclastes",
     "Comment la durabilité peut-elle devenir un critère",
     "When Profit Conflicts with Sustainability",
-    "Jusqu'où vaut-il la peine de viser l'idéal"
+    "Jusqu'où vaut-il la peine de viser l'idéal",
+    "not at any cost",
+    "fournisseur de t-shirts",
+    "boules boosty",
+    "transparence reelle ou exercice"
    ]
   },
   {
@@ -231,7 +245,8 @@
     4
    ],
    "r": [
-    "Libérer la Suisse des énergies fossiles"
+    "Libérer la Suisse des énergies fossiles",
+    "argentine de milei"
    ]
   }
  ],
@@ -318,7 +333,8 @@
    "r": [
     "Glasl",
     "From Project Manager to Leader",
-    "Comment lutter contre l'ingérence"
+    "Comment lutter contre l'ingérence",
+    "gestion des conflits entre theorie et terrain"
    ]
   },
   {
@@ -331,7 +347,8 @@
    "r": [
     "Measure What Matters",
     "Making Things Happen",
-    "Gestion de projet 3"
+    "Gestion de projet 3",
+    "tableaux de bords vraiment utiles"
    ]
   },
   {
@@ -372,7 +389,8 @@
     "Existing alongside a near-monopoly",
     "Comment valoriser correctement son travail",
     "Analyser Pablo Escobar",
-    "SF Stratégie d'entreprise"
+    "SF Stratégie d'entreprise",
+    "your strategy need a strategy"
    ]
   },
   {
@@ -423,7 +441,8 @@
     "Good Strategy / Bad Strategy",
     "The art of the long view",
     "How can PMT choose its next pivot",
-    "Comment structurer une stratégie viable"
+    "Comment structurer une stratégie viable",
+    "your strategy need a strategy"
    ]
   },
   {
@@ -466,7 +485,9 @@
    ],
    "r": [
     "Psycho Marketing",
-    "Comment intégrer et répondre aux besoins de clients"
+    "Comment intégrer et répondre aux besoins de clients",
+    "mapping experiences",
+    "sf english & marketing 2"
    ]
   },
   {
@@ -502,7 +523,8 @@
     "Marc Vandercammen",
     "Marketing insights from A-Z",
     "De l'intuition à la méthode",
-    "How can you maximise your marketing reach"
+    "How can you maximise your marketing reach",
+    "marketing plan for a first nighttime event"
    ]
   },
   {
@@ -530,7 +552,8 @@
     "Un nom peut-il vraiment faire réussir",
     "Why has PimpMyTable sold neither",
     "Comment se crée une réputation de professionnel",
-    "Comment developper un concept"
+    "Comment developper un concept",
+    "propriete intellectuelle. precis"
    ]
   },
   {
@@ -551,7 +574,8 @@
     "The Tipping Point",
     "Comment être actif sur LinkedIn",
     "SF English and Marketing",
-    "SF English et marketing"
+    "SF English et marketing",
+    "mapping experiences"
    ]
   },
   {
@@ -568,7 +592,8 @@
     "The way of the wolf",
     "The Psychology of Persuasion",
     "Comment ma posture commerciale",
-    "Comment lever ce blocage invisible"
+    "Comment lever ce blocage invisible",
+    "sf english & marketing 2"
    ]
   },
   {
@@ -595,7 +620,9 @@
    "r": [
     "Introduction à la comptabilité",
     "Comptabilité Générale",
-    "SF Comptabilité"
+    "SF Comptabilité",
+    "comptabilite financiere 1",
+    "sf finance|2026-11-25"
    ]
   },
   {
@@ -605,7 +632,10 @@
     1,
     2
    ],
-   "r": []
+   "r": [
+    "comptabilite financiere 1",
+    "sf finance|2026-11-25"
+   ]
   },
   {
    "n": "Budget et trésorerie",
@@ -732,7 +762,7 @@
    ],
    "r": [
     "An Introduction to Statistical Learning",
-    "SF Statistiques|2026-12-01"
+    "sf statistique semestre 3"
    ]
   },
   {
@@ -741,7 +771,9 @@
    "niv": [
     4
    ],
-   "r": []
+   "r": [
+    "everybody lies"
+   ]
   },
   {
    "n": "Science des données",
@@ -752,7 +784,9 @@
    ],
    "r": [
     "Data science for Business",
-    "Big Data, Small Data, Stupid Data"
+    "Big Data, Small Data, Stupid Data",
+    "everybody lies",
+    "sf statistique semestre 3"
    ]
   }
  ],
@@ -782,7 +816,9 @@
    "r": [
     "Thinking Fast and Slow",
     "La procrastination",
-    "Comment vaincre la routine"
+    "Comment vaincre la routine",
+    "comprendre ce que je rend",
+    "sf ia|2026-12-09"
    ]
   },
   {
@@ -961,7 +997,9 @@
     5
    ],
    "r": [
-    "Comment améliorer ses présentations orales"
+    "Comment améliorer ses présentations orales",
+    "demain je parle en public",
+    "presenting immopick to agencies"
    ]
   },
   {
@@ -985,7 +1023,8 @@
     "De Oratore",
     "La rhétorique : comment formuler",
     "How to win friends",
-    "L'art de motiver"
+    "L'art de motiver",
+    "presenting immopick to agencies"
    ]
   },
   {
@@ -1104,7 +1143,8 @@
    "r": [
     "The PARA Method",
     "Comment améliorer ma planification",
-    "Comment me diriger moi-même"
+    "Comment me diriger moi-même",
+    "the effective executive"
    ]
   },
   {
@@ -1122,7 +1162,8 @@
     "La procrastination",
     "Comment rester constant et autodiscipliné",
     "Comment maintenir la qualité et la continuité",
-    "Comment vaincre la routine"
+    "Comment vaincre la routine",
+    "the effective executive"
    ]
   },
   {
@@ -1205,7 +1246,9 @@
     "Comment rendre les réunions d'équipe plus efficaces",
     "Comment organiser une co-direction",
     "Comment faire avancer rapidement un projet",
-    "Comment lancer un projet"
+    "Comment lancer un projet",
+    "team of teams",
+    "sf coaching 2"
    ]
   },
   {
@@ -1257,7 +1300,8 @@
    ],
    "r": [
     "Crucial Conversations",
-    "Quel est le rôle du chef de projet dans la gestion d'un conflit"
+    "Quel est le rôle du chef de projet dans la gestion d'un conflit",
+    "gestion des conflits entre theorie et terrain"
    ]
   },
   {
@@ -1293,7 +1337,9 @@
     "From Project Manager to Leader",
     "J'ai osé me lancer",
     "Leadership naturel ou leadership négocié",
-    "Le management des manuels"
+    "Le management des manuels",
+    "team of teams",
+    "multipliers, liz wiseman"
    ]
   },
   {
@@ -1310,7 +1356,9 @@
     "Coacher et être coaché",
     "Coaching d'équipe",
     "SF Coaching 1",
-    "Comment coacher une équipe qui perd en motivation"
+    "Comment coacher une équipe qui perd en motivation",
+    "multipliers, liz wiseman",
+    "sf coaching 2"
    ]
   }
  ],

@@ -4,6 +4,17 @@ Usage : savoir ce qui a changé sur le site, pourquoi, et où on en est.
 
 # Historique des changements du site « Carte des compétences »
 
+## 2026-12-20 : rapports personnels ouverts à tous, avec forces et compétences à renforcer
+
+Statut : fait et testé en local (Arthur, une personne sans niveaux, un faux ancien lien). Pas encore en ligne, en attente de l'accord de Léon.
+
+- Plus de liens privés chiffrés : un onglet « Rapports » avec la liste des 20 personnes (18 avec niveaux, 2 auteurs sans questionnaire). Tout le monde voit le rapport de tout le monde (décision de Léon : transparence dans l'équipe). Les anciens liens personnels ouvrent toujours la bonne personne.
+- Sur la roue : à côté de chaque compétence, le nombre de LI et d'AR écrites par la personne depuis le début (les SF ne comptent pas, ni les ressources rattachées à presque toutes les compétences).
+- Dans le panneau : les deux points forts (le plus de LI et AR, avec la liste) et les deux compétences à renforcer (le moins de LI et AR, avec deux LI ou AR validées de l'équipe pour démarrer), puis les prochains pas comme avant.
+- `perso.py` écrit les niveaux en clair dans `perso.json`.
+- Même jour, à la demande de Léon (« trop d'infos, allons à l'essentiel ») : le panneau ne garde que les deux points forts et les deux compétences à renforcer (nom et nombre de LI et AR, une seule lecture conseillée pour chaque compétence à renforcer). Les « prochains pas » et les longues phrases disparaissent de la première vue ; le détail s'ouvre en cliquant sur une compétence. Tient sur un écran d'ordinateur sans faire défiler.
+- Même jour, retours de Léon (« pas clair, par rapport à quoi ? ») : « Points forts » et « À renforcer » deviennent « Le plus écrit » et « Le moins écrit », avec une phrase qui dit que le calcul se fait sur les LI et AR écrites par la personne, pas sur ses niveaux. La lecture conseillée n'est plus proposée deux fois. Prénom de Julie corrigé dans `perso/niveaux-personnes.json` (« Julien » venait d'une faute dans sa réponse Tally). Les learning contracts (LCI, LCE) de la compétence 8 sont marqués « à prouver soi-même » dans `exigences.json` : ce ne sont pas des lectures, ils ne s'affichent plus en « À lire ».
+
 ## 2026-10-03 : style Apple, finitions
 
 Statut : fait, vérifié par captures d'écran (ordinateur clair et sombre, mobile 390 px).
@@ -276,3 +287,23 @@ Quoi : l'onglet « Trous » ne cherchait les mots-clés que dans les titres des 
 ## 2026-12-19, mise à jour à la main depuis Notion
 
 Quoi : relecture des bases Notion et reconstruction du site, hors de la mise à jour automatique du lundi. 182 LI, 124 AR et 29 SF reliées aux 14 compétences. Depuis le 14.12 : 2 LI ajoutées (Everybody Lies, Seth Stephens-Davidowitz ; The Effective Executive, Peter F. Drucker), la fiche Effectuation renommée. Pourquoi : Léon met le site à jour pour qu'il serve au portfolio (SD du 17.12). Statut : en ligne (GitHub et Vercel).
+
+## 2026-12-19, pages personnelles « Mon rapport »
+
+Quoi : une vue « Mon rapport » ouverte seulement par un lien personnel (`#moi=<jeton>`), sans bouton dans le menu. Elle montre, compétence par compétence : niveau de départ et niveau visé, les critères de chaque niveau à franchir avec les LI, AR et SF de l'équipe qui en parlent, « à qui demander » (auteurs des ressources validées), la théorie demandée, et les ressources de la personne. En tête : 4 chiffres et « par où commencer » (les 3 compétences où l'équipe offre le moins d'appui). Les niveaux viennent du questionnaire Tally (17 réponses) et du LCI de Léon, rangés hors du dépôt dans `../perso/niveaux-personnes.json` ; `perso.py` les chiffre (AES-GCM, clé tirée du jeton) dans `perso.json`, seul fichier publié : sans le lien, les niveaux de chacun restent illisibles. Liens dans `../perso/liens.md`. Pourquoi : rapport de connaissances personnalisé voulu par Léon (19.12), pour que chacun voie où il en est et sur quoi s'appuyer pour son portfolio. Statut : testé en local (bon lien et lien faux), pas encore en ligne, attend l'accord de Léon.
+
+## 2026-12-19, liens lus entre ressources et critères
+
+Quoi : `liens-lus.json` relie chaque critère des 5 niveaux aux ressources qui en parlent vraiment, après lecture du titre et du résumé de chaque fiche par Claude (un sous-agent, 147 critères, 405 rattachements, 8 ressources au plus par critère). `build.py` l'utilise à la place des mots-clés quand il existe. Écartés par exemple : Propaganda sous « méthodes de recherche ». 21 critères n'ont aucune ressource (surtout expérience et anglais). Niveau 3 : 51 critères couverts sur 61 (52 avec les mots-clés). Pourquoi : Léon trouvait les liens par mots-clés peu fiables. Coût : environ 137 000 tokens. Statut : en local ; les nouvelles fiches ne sont pas encore lues automatiquement (elles gardent la méthode par mots-clés tant que le fichier n'est pas refait).
+
+## 2026-12-19, roue plus calme et « Tes prochains pas »
+
+Quoi : la roue garde sa taille quand on passe d'une compétence à l'autre (colonnes fixes, le panneau ne déborde plus). Les étoiles et « par où commencer » (3 compétences où l'équipe offre le moins d'appui) sont retirés. À la place, l'accueil du panneau montre « Tes prochains pas » : les 3 fiches de l'équipe qui couvrent le plus de critères à franchir pour la personne (sans ses propres fiches), et les 3 personnes qui ont travaillé le plus de ses critères. Pourquoi : Léon trouvait le changement de taille pas beau, ne voulait plus des étoiles, et veut que la page soit vraiment utile (une action concrète, pas un constat). Statut : testé en local sur le lien de Léon, pas encore en ligne.
+
+## 2026-12-19, les ressources récentes rangées dans les branches
+
+Quoi : 29 ressources validées n'étaient rangées dans aucune branche (les arbres datent du 07.11). Après lecture des fiches, chacune est ajoutée dans `arbres.json` à une ou deux branches de sa compétence (49 rattachements). 3 anciens renvois cassés par un renommage dans Notion sont retirés (Hack VS, gaspillage Boosty, SF Statistiques du 01.12) : les fiches renommées sont rangées sous leur nouveau titre. Résultat : 335 ressources sur 335 dans une branche, « Tout est trouvé » à la vérification. Branches vides : de 5 à 3 (Outils bureautiques, Apprendre par l'action, Réseau international) ; Cadre juridique et fiscal se remplit avec la LI Comptabilité financière 1 et la SF Finance, Données non structurées avec Everybody Lies. Pourquoi : Léon présente les branches dans le rapport de connaissances de la SD du 21.12. Statut : en local, pas publié (part avec les pages personnelles quand Léon donnera son accord).
+
+## 2026-12-21, rapports : les manques d'abord, chaque lecture avec son auteur
+
+Quoi : dans l'onglet « Rapports », l'accueil commence par un encadré orange « À combler » (nombre de critères des niveaux à franchir sans aucune LI ni AR validée de l'équipe, plus la théorie demandée non lue, compétence par compétence). Dans le détail d'une compétence, les critères manquants passent en tête dans le même encadré, puis « Avec un appui de l'équipe ». Chaque ressource est maintenant suivie de ses auteurs (« par … »), et toutes les ressources d'un critère sont montrées : avant, la page coupait à 3 ressources et à 2 noms (« Demande à X ou Y »), d'où 3 lectures de 3 personnes avec seulement 2 noms cités. Pourquoi : retours reçus par Léon sur le rapport. Statut : testé en local sur le rapport de Léon, pas encore en ligne.
