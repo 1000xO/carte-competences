@@ -1,0 +1,1007 @@
+# Carte des compétences
+
+Les 14 compétences de l'équipe Sedniner (Team Academy), leurs branches et les ressources de l'équipe : lectures individuelles (LI), articles réflexifs (AR) et sessions de formation (SF). Une branche sans ressource est un trou à combler.
+
+Données Notion du 2026-12-27 10:28.
+
+## Compétence 1 : Traitement de l’information et méthodologies de recherche
+
+### Méthodes de recherche
+
+Trouver une information fiable avec la bonne méthode (moteurs, sources bibliographiques, entretiens, experts) et savoir décrire la méthode suivie.
+
+- The Mom Test, Rob Fitzpatrick (lecture individuelle, par Léon Besse, Samuel Romeira, Yohan Chiovetta, validée, 2025-09-25) : https://chief-zinnia-fe9.notion.site/279f31e11ebc809b8cfff12b17df4e69
+- The Delphi Method , Murray Turoff (lecture individuelle, par Yohan Chiovetta, validée, 2025-09-26) : https://chief-zinnia-fe9.notion.site/27af31e11ebc80338bd3d75a1ea639cb
+- SF Méthodologie et Veille (session de formation, responsables : Sonia Derouiche, Yohan Chiovetta, avec Thierry Gaillard, suivie, 2025-11-18) : https://chief-zinnia-fe9.notion.site/28cf31e11ebc805e932bd700b4be6dce
+- SF Méthodologie et veille (session de formation, responsables : Sonia Derouiche, Yohan Chiovetta, suivie, 2026-04-21) : https://chief-zinnia-fe9.notion.site/309f31e11ebc80cf8d65e10733e0c8aa
+
+### Veille stratégique
+
+Monter un plan et des outils de veille, la pratiquer dans tous ses projets, jusqu'à la veille prospective et aux mandats de veille.
+
+- 100 fiches pour organiser sa veille sur internet (lecture individuelle, par Patrick Dias, validée, 2026-05-19) : https://chief-zinnia-fe9.notion.site/365f31e11ebc80ed9679c31541dbdde5
+- SF Méthodologie et Veille 2 (session de formation, responsables : Yohan Chiovetta, Sonia Derouiche, suivie) : https://chief-zinnia-fe9.notion.site/366f31e11ebc80389a29f8c1d1d61480
+
+### Esprit critique
+
+Comparer les sources, repérer la manipulation et les chiffres trompeurs.
+
+- Propaganda: Comment manipuler l’opinion en démocratie, Edward Bernays (lecture individuelle, par Sonia Derouiche, validée, 2025-09-28) : https://chief-zinnia-fe9.notion.site/27cf31e11ebc80198d0ef57aae0f438b
+- How to Make the World Add Up de Hardford (lecture individuelle, par Luciano Caronna, validée, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc80c491f3c9e3eac9b8a7
+
+### Structurer l'information
+
+Résumer, synthétiser, citer et organiser l'information selon l'usage, business ou académique.
+
+- The Pyramid Principle, Barbara Minto (lecture individuelle, par Lionel Formaz, validée, 2026-03-12) : https://chief-zinnia-fe9.notion.site/321f31e11ebc80708b33d167f069174c
+- The Knowledge Creating Company, Nonaka & Takeuchi (lecture individuelle, par Léon Besse, validée, 2026-09-17) : https://chief-zinnia-fe9.notion.site/3def31e11ebc8070a42fedee4c699f35
+
+### Bases de données
+
+Accéder aux bases de données, gratuites ou payantes, et garder une information traçable et fiable.
+
+- Big Data, Small Data, Stupid Data - Antoine Denois (lecture individuelle, par Sonia Derouiche, validée, 2025-11-26) : https://chief-zinnia-fe9.notion.site/2b7f31e11ebc807390edf392d707e511
+
+### Intelligence artificielle
+
+Comprendre les enjeux des contenus générés par l'IA, la citer, puis l'utiliser de façon critique en gérant ses risques.
+
+- Co-Intelligence: Living and Working with AI, Ethan Mollick (lecture individuelle, par Léon Besse, Samuel Romeira, Yohan Chiovetta, validée, 2026-10-21) : https://chief-zinnia-fe9.notion.site/400f31e11ebc801cac0ac4ff6d43c376
+- Comprendre ce que je rend quand j’utilise l’IA (article réflexif, par Joël Vauché, validée, 2026-11-11) : https://chief-zinnia-fe9.notion.site/415f31e11ebc80a3b5b5d5e2bc8aa9e7
+
+### Cadre juridique
+
+Normes APA, plagiat, droit d'auteur, protection des données, recherche de marques et de brevets.
+
+- Droit de l’intelligence artificielle – Sabine Marcellin (lecture individuelle, par Arthur De Meuron, Joël Vauché, Loïc Matteo Favre, validée, 2025-11-16) : https://chief-zinnia-fe9.notion.site/2adf31e11ebc80398b65f98311cfff6c
+- La protection des données personnelles en 100 questions réponses, Raimondo Laurane (lecture individuelle, par Julie Travelletti, Noa Reynard, Samuel Romeira, validée, 2025-12-04) : https://chief-zinnia-fe9.notion.site/29cf31e11ebc80bebaceca505ac79174
+- Propriété intellectuelle. Précis de droit suisse, Ivan Cherpillod (lecture individuelle, par Lionel Formaz, validée, 2026-12-02) : https://chief-zinnia-fe9.notion.site/42af31e11ebc805e9acfc996b30295df
+
+### Outils bureautiques
+
+Utiliser Word, PowerPoint et Excel pour produire des documents et des présentations de qualité.
+
+Aucune ressource pour l'instant.
+
+## Compétence 2 : Economie et durabilité
+
+### Enjeux socio-économiques
+
+Repérer les grands enjeux (climat, transition énergétique, commerce, richesses, industrie 4.0), en débattre en Team Company, animer des workshops et publier des argumentaires critiques.
+
+- La quatrième révolution industrielle, Klaus Schwab (lecture individuelle, par Samuel Romeira, Arthur De Meuron, Yohan Chiovetta, validée, 2026-04-19) : https://chief-zinnia-fe9.notion.site/347f31e11ebc8058a95ad102a95be9c6
+- Guerre en Iran : impact sur l’économie mondiale et les marchés financiers, Charles-Henry Monchau (lecture individuelle, par Yohan Chiovetta, Loïc Matteo Favre, Léon Besse, validée, 2026-03-04) : https://chief-zinnia-fe9.notion.site/319f31e11ebc80bda13be6f2cd596227
+- Métaux rares - la nouvelle guerre des ressources, Bertrand Beauté et Ludovic Chappex (SWISSQUOTE) (lecture individuelle, par Thiévent, Lionel Formaz, Luciano Caronna, validée, 2026-09-09) : https://chief-zinnia-fe9.notion.site/3d6f31e11ebc80f99732dedd2fe40928
+- Désinformation économique, Myret Zaki (lecture individuelle, par Valentin Clausen, Yacine Bensaïd, Patrick Dias, validée, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc8001ade9ed653d6e5654
+- The Israeli-Palestinian conflict: what are the short- and long-term economic costs, and what do CSR reports say about corporate responsibility in this context? (article réflexif, par Sonia Derouiche, validée, 2026-10-12) : https://chief-zinnia-fe9.notion.site/3f7f31e11ebc8050a128f4d59f8fd474
+- L'intelligence artificielle : moteur de la transition durable ou nouvelle source de défis économiques et environnementaux ? (article réflexif, par Noa Reynard, en cours, 2026-07-30) : https://chief-zinnia-fe9.notion.site/3adf31e11ebc8098872ac879fd64b264
+- L’impact de l’IA et la digitalisation de la comptabilité des PME (article réflexif, par Loïc Matteo Favre, validée, 2025-10-14) : https://chief-zinnia-fe9.notion.site/28cf31e11ebc80a19bb4c451734510cd
+- L’intelligence artificielle à travers les trois piliers de la durabilité (article réflexif, par Valentin Clausen, validée, 2025-11-04) : https://chief-zinnia-fe9.notion.site/2a1f31e11ebc800da8ddd62b6d032d22
+- Innovating without betraying the terroir: Rethinking the agro/oenotourism events in Valais (article réflexif, par Thiévent, validée, 2026-11-11) : https://chief-zinnia-fe9.notion.site/415f31e11ebc80388e08ffeac17b2027
+- Hack VS: Did It Make Any Difference? (article réflexif, par Samuel Romeira, en cours, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc806f9d6bf0f3c469c4f2
+
+### Marchés et microéconomie
+
+Les bases de la microéconomie et de l'économie de marché, puis le comportement des entreprises selon le type de marché.
+
+- Economix - Michael Goodwin et Dan E Burr (lecture individuelle, par Joël Vauché, validée, 2026-03-10) : https://chief-zinnia-fe9.notion.site/31ff31e11ebc80e3bfe4f98a80d2515d
+- Économie politique contemporaine (Jean‑Didier Lecaillon) (lecture individuelle, par Noa Reynard, validée, 2026-03-05) : https://chief-zinnia-fe9.notion.site/31af31e11ebc802ab52de4dc9a793f0c
+- Google Story - David A. Vise (lecture individuelle, par Sonia Derouiche, validée, 2026-03-06) : https://chief-zinnia-fe9.notion.site/31bf31e11ebc801bbacff2b4b8870d0e
+- The Zero Marginal Cost Society – Jeremy Rifkin (lecture individuelle, par Arthur De Meuron, validée, 2025-12-17) : https://chief-zinnia-fe9.notion.site/2ccf31e11ebc806a9b8ac9618216b795
+- Comment analyser une entreprise cotée en bourse? (article réflexif, par Luciano Caronna, validée, 2026-09-17) : https://chief-zinnia-fe9.notion.site/3def31e11ebc8052a8c4e626f31121b9
+- How much is a Google review worth, and how much can we charge for it? (article réflexif, par Léon Besse, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc8000b657f1d3ef343110
+- Mettre en avant un bien qui se vendrait tout seul ? La valeur économique de la mise en avant immobilière dans un marché suisse en pénurie (article réflexif, par Patrick Dias, en cours, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc80cca3f9e30b5f9b61c1
+- Dans quelles conditions une prestation gratuite peut-elle constituer un investissement économiquement durable pour une jeune entreprise ? (article réflexif, par Mirco Aso, validée, 2026-09-21) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc80398086e4712b88695d
+- Investing in AI for an accounting product: how to decide, fund, and price it so the investment pays off? (article réflexif, par Sonia Derouiche, validée, 2026-10-12) : https://chief-zinnia-fe9.notion.site/3f7f31e11ebc80c9b3e7f87c49c76469
+- Comment un projet créatif peut-il construire un modèle économique viable dans une économie numérique dominée par les grandes plateformes ? (article réflexif, par Yacine Bensaïd, validée, 2026-03-15) : https://chief-zinnia-fe9.notion.site/324f31e11ebc80b7bba8f563a1a5154e
+- Comprendre avant d’entreprendre : quelles bases maîtriser pour créer une offre œnotouristique en Valais ? (article réflexif, par Lionel Formaz, validée, 2026-10-30) : https://chief-zinnia-fe9.notion.site/409f31e11ebc803a86d1f1d9fcf92bb3
+- Integrated Marketing Communications - Philip Kitchen & Patrick de Pelsmacker (lecture individuelle, par Sonia Derouiche, validée, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc80f38560e11511477c40
+- How much should a student party cost? Demand, price elasticity and tiered pricing (article réflexif, par Macgeorge, validée, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80649fc6e004410af6e9
+- Comment produire juste assez de boules Boosty pour ne pas manquer, sans gaspiller, chez nous comme chez nos revendeurs ? (article réflexif, par Julie Travelletti, validée, 2026-11-14) : https://chief-zinnia-fe9.notion.site/418f31e11ebc80e59a66fbc910a7db63
+
+### Économie internationale
+
+La globalisation du commerce et ses effets sur les entreprises, jusqu'aux petites entreprises qui dépendent de chaînes mondiales.
+
+- Globalisation and sustainability: a small Valais business that depends on global supply chains (article réflexif, par Macgeorge, Mirco Aso, validée, 2026-10-01) : https://chief-zinnia-fe9.notion.site/3ecf31e11ebc80c28f14d35050c086d2
+- Quel est le coût réel et l’impact carbone d’importer un produit depuis Shenzhen en Suisse, et quel mode de transport permet de trouver le meilleur équilibre entre les deux ? (article réflexif, par Luciano Caronna, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc80beb4b5c6a9da528b60
+- What Finland taught me about international economics and sustainable business models (article réflexif, par Abdulla Ahmadi, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc800ea7edcfe7e4e7caa6
+- Quelle est l’influence du contexte économique national et international sur l’organisation, la viabilité et les opportunités de développement de mes projets concrets ? (article réflexif, par Lionel Formaz, Joël Vauché, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc80fe8262db404c7f0e5e
+- Comment choisir notre fournisseur de t-shirts en comparant le coût réel d’un t-shirt fabriqué en Chine, en Europe ou en Suisse, et pas seulement son prix d’achat ? (article réflexif, par Arthur De Meuron, validée, 2026-11-25) : https://chief-zinnia-fe9.notion.site/423f31e11ebc80fa9013c0cca1582dc5
+
+### Monnaie et macroéconomie
+
+La comptabilité nationale et ses résultats, les fondamentaux de la politique monétaire et leur effet sur un projet.
+
+- La monnaie et ses mécanismes, Dominique Plihon (lecture individuelle, par Samuel Romeira, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc80c59a88febb8c2ba903
+- Quand la BNS bouge, mon projet bouge-t-il ? (article réflexif, par Yohan Chiovetta, validée, 2026-09-18) : https://chief-zinnia-fe9.notion.site/3dff31e11ebc8023bf10ddb554efe1ef
+- Quand la BNS entre dans mon budget : comprendre l’impact du taux directeur et de l’inflation sur l’organisation d’un événement étudiant (article réflexif, par Abdulla Ahmadi, en cours, 2026-09-21) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc80d1b71cd2b7409e0f2f
+- SF économie et durabilité 2 (session de formation, responsables : Sonia Derouiche, avec Spahijaj Egzon, suivie, 2026-11-03) : https://chief-zinnia-fe9.notion.site/3ecf31e11ebc8056bdc4f9f6bb99881f
+- Le contexte actuel de l’Argentine de Milei (lecture individuelle, par Loïc Matteo Favre, en cours, 2026-11-30) : https://chief-zinnia-fe9.notion.site/428f31e11ebc804d9c64e4bc66fa9ecd
+- Le Valais s’est-il appauvri du jour au lendemain ? Ce que la révision du PIB change (ou pas) pour PimpMyTable Annonce de l'AR (article réflexif, par Lionel Formaz, en cours, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80f78a4dd9a89e6d58e9
+- Why did I stop buying Bitcoin? (article réflexif, par Léon Besse, validée, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80d5b90ce18b9c7e4d76
+
+### Limites de la croissance
+
+Un regard critique sur la croissance économique et ses impacts à court et long terme.
+
+- Donella Meadows, Dennis Meadows, Jørgen Randers, Les Limites à la croissance (lecture individuelle, par Arthur De Meuron, validée, 2026-05-12) : https://chief-zinnia-fe9.notion.site/35ef31e11ebc80fdb908d54d524d9615
+- La théorie du donut, Kate Raworth (lecture individuelle, par Arthur De Meuron, Léon Besse, Joël Vauché, validée, 2026-10-03) : https://chief-zinnia-fe9.notion.site/3eef31e11ebc80bcac22ce8ce2e1ef58
+
+### Durabilité et ODD
+
+Connaître les 17 objectifs de développement durable et mesurer l'impact de ses projets par rapport à eux.
+
+- Let’s Make a Change - Judith Drews (lecture individuelle, par Léon Besse, validée, 2025-11-14) : https://chief-zinnia-fe9.notion.site/2abf31e11ebc809a8d00d774b86b2271
+- Comment choisir un mode de livraison pour nos tables qui soit à la fois rentable et le moins polluant possible ? (article réflexif, par Thiévent, validée, 2026-10-23) : https://chief-zinnia-fe9.notion.site/402f31e11ebc807a8727ddbefbd88a52
+- Comment un projet alimentaire peut-il réduire son impact environnemental à travers le choix des ingrédients et de l’emballage? (article réflexif, par Julie Travelletti, validée, 2026-03-07) : https://chief-zinnia-fe9.notion.site/31cf31e11ebc80deb96af8c211b62db6
+- Comment notre plateforme immobilière peut-elle rendre sa durabilité mesurable plutôt que symbolique, sans freiner sa croissance économique ? (article réflexif, par Valentin Clausen, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc80e691a6c5fcbf3f5f25
+- Quel est l’impact durable d’un événement comme The Rise of BPM de la maison Althea ? (article réflexif, par Joël Vauché, validée, 2025-11-16) : https://chief-zinnia-fe9.notion.site/2adf31e11ebc80be9cb8fb1c9d89f229
+- Comment l’usage de plateformes collaboratives comme Notion peut-il rendre les projets BTA plus durables, économiques et inclusifs ? (article réflexif, par Sonia Derouiche, validée, 2025-11-29) : https://chief-zinnia-fe9.notion.site/2baf31e11ebc802b8bd6c8bc3f46311b
+- Le coût caché du remplacement : Comment convaincre le client par l'argument économique et écologique. (article réflexif, par Patrick Dias, validée, 2026-03-24) : https://chief-zinnia-fe9.notion.site/32df31e11ebc80bcaa92c8110bd3ea35
+- Peut-on revendiquer un impact durable avant d'avoir un modèle rentable ? (article réflexif, par Yohan Chiovetta, validée, 2026-09-18) : https://chief-zinnia-fe9.notion.site/3dff31e11ebc80e19099e2fd29ccff9c
+- SF Economie et durabilité (session de formation, responsables : Noa Reynard, Loïc Matteo Favre, avec Daniel Amrein, suivie, 2026-05-12) : https://chief-zinnia-fe9.notion.site/309f31e11ebc80e19de8fed462b63c33
+- SF économie et durabilité 2 (session de formation, responsables : Sonia Derouiche, avec Spahijaj Egzon, suivie, 2026-11-03) : https://chief-zinnia-fe9.notion.site/3ecf31e11ebc8056bdc4f9f6bb99881f
+- Innovating without betraying the terroir: Rethinking the agro/oenotourism events in Valais (article réflexif, par Thiévent, validée, 2026-11-11) : https://chief-zinnia-fe9.notion.site/415f31e11ebc80388e08ffeac17b2027
+- Comment produire juste assez de boules Boosty pour ne pas manquer, sans gaspiller, chez nous comme chez nos revendeurs ? (article réflexif, par Julie Travelletti, validée, 2026-11-14) : https://chief-zinnia-fe9.notion.site/418f31e11ebc80e59a66fbc910a7db63
+
+### Entreprise responsable
+
+La RSE et la lecture critique des rapports RSE, et la durabilité comme critère de décision de l'entreprise.
+
+- Business Model Vert, L’économie durable comme stratégie gagnante - Maximilien Barbec (lecture individuelle, par Julie Travelletti, validée, 2025-11-10) : https://chief-zinnia-fe9.notion.site/2a7f31e11ebc80ffae14fc1dc0c1b596
+- Entrepreneuriat Durable (lecture individuelle, par Luciano Caronna, validée, 2026-03-06) : https://chief-zinnia-fe9.notion.site/31bf31e11ebc80f7a0aed14c4f183619
+- Piloter un développement responsable, Olivier Dubigeon (lecture individuelle, par Arthur De Meuron, validée, 2026-02-21) : https://chief-zinnia-fe9.notion.site/30ef31e11ebc80fca631e1c0e9c3ca8d
+- Pour une prospérité durable La nouvelle nature de l'entreprise sommaire, André Hoffmann (lecture individuelle, par Noa Reynard, validée, 2025-11-26) : https://chief-zinnia-fe9.notion.site/2b7f31e11ebc80c38fc8d86b1a74370b
+- L’Entreprise Robuste, Olivier Charbonnier (lecture individuelle, par Léon Besse, annoncée ou à venir, 2026-05-12) : https://chief-zinnia-fe9.notion.site/35ef31e11ebc80eeaaeacc227db27a04
+- BD Modèles économiques de demain, Christophe Sempels (lecture individuelle, par Stefanie Santos, validée, 2025-10-11) : https://chief-zinnia-fe9.notion.site/289f31e11ebc808bbe20d29270503e07
+- 10 Leçons iconoclastes pour réussir, Richard Branson (lecture individuelle, par Mirco Aso, validée, 2025-12-05) : https://chief-zinnia-fe9.notion.site/2c0f31e11ebc807e9c8fffd6a93de37f
+- Comment la durabilité peut-elle devenir un critère de décision entrepreneuriale et non une contrainte ? (article réflexif, par Yacine Bensaïd, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc80069ecfde0b513a966a
+- When Profit Conflicts with Sustainability: How Should I Decide as an Entrepreneur? (article réflexif, par Samuel Romeira, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc804faf74c4c4527fd08d
+- Jusqu’où vaut-il la peine de viser l’idéal quand nos moyens sont limités, et où s’arrête le juste compromis ? (article réflexif, par Arthur De Meuron, validée, 2026-10-26) : https://chief-zinnia-fe9.notion.site/405f31e11ebc80c18c00da518d5a17a7
+- Sustainable, but Not at Any Cost: How Far Should a Young Company Go? (article réflexif, par Noa Reynard, validée, 2026-09-23) : https://chief-zinnia-fe9.notion.site/3e4f31e11ebc80f395c2ecc6a785601a
+- Comment choisir notre fournisseur de t-shirts en comparant le coût réel d’un t-shirt fabriqué en Chine, en Europe ou en Suisse, et pas seulement son prix d’achat ? (article réflexif, par Arthur De Meuron, validée, 2026-11-25) : https://chief-zinnia-fe9.notion.site/423f31e11ebc80fa9013c0cca1582dc5
+- Comment produire juste assez de boules Boosty pour ne pas manquer, sans gaspiller, chez nous comme chez nos revendeurs ? (article réflexif, par Julie Travelletti, validée, 2026-11-14) : https://chief-zinnia-fe9.notion.site/418f31e11ebc80e59a66fbc910a7db63
+- RSE : transparence réelle ou exercice de communication ? Ce que les grands rapports m’apprennent pour le Kit Créatif (article réflexif, par Noa Reynard, annoncée ou à venir, 2026-11-11) : https://chief-zinnia-fe9.notion.site/415f31e11ebc807c8de0c413c8b79a5b
+
+### Politiques publiques
+
+Les instruments de l'État pour intervenir sur les marchés : politiques économiques, énergétiques et environnementales.
+
+- Libérer la Suisse des énergies fossiles, Roger Nordmann (lecture individuelle, par Yacine Bensaïd, validée, 2025-10-23) : https://chief-zinnia-fe9.notion.site/279f31e11ebc80719774e2fb7f657b3f
+- Le contexte actuel de l’Argentine de Milei (lecture individuelle, par Loïc Matteo Favre, en cours, 2026-11-30) : https://chief-zinnia-fe9.notion.site/428f31e11ebc804d9c64e4bc66fa9ecd
+
+## Compétence 3 : Gestion de projets
+
+### Lancer un projet
+
+Passer d'une idée à un projet, de la conception (pré-Motorola) à la mise en œuvre (Motorola), en commençant par de petits projets et le 24h client.
+
+- Concevoir et lancer un projet, Raphaël Cohen (lecture individuelle, par Abdulla Ahmadi, Valentin Clausen, Yacine Bensaïd, validée, 2025-09-29) : https://chief-zinnia-fe9.notion.site/27df31e11ebc808ab0b7e9d70c4d036a
+- L’art de se lancer 2.0, Guy Kawasaki (lecture individuelle, par Noa Reynard, validée, 2025-09-26) : https://chief-zinnia-fe9.notion.site/27cf31e11ebc80cdb1c2ed28cd2e1bae
+- Comment lancer un projet? (article réflexif, par Samuel Romeira, validée, 2026-03-07) : https://chief-zinnia-fe9.notion.site/31cf31e11ebc80cb8e8fddc20afbb8bd
+- How to organize and manage an event from A to Z (article réflexif, par Léon Besse, validée, 2026-09-23) : https://chief-zinnia-fe9.notion.site/3e4f31e11ebc806bbad5dcbf05e98625
+- The Creative Habit par Twyla Tharp (lecture individuelle, par Mirco Aso, validée, 2026-02-28) : https://chief-zinnia-fe9.notion.site/315f31e11ebc80f0a8e9fa5db75c238d
+
+### Planifier
+
+Découper les tâches, Gantt, chemin critique, jalons, objectifs SMART, budget : planifier puis tenir le plan.
+
+- Gestion de projets, le guide exhaustif du management de projets, Robert Buttrick & Guillaume Chanson. (lecture individuelle, par Joël Vauché, validée, 2026-09-15) : https://chief-zinnia-fe9.notion.site/3dcf31e11ebc8054b116d4269ae0f00d
+- Organiser la conduite d’un projet (lecture individuelle, par Luciano Caronna, validée, 2026-04-16) : https://chief-zinnia-fe9.notion.site/344f31e11ebc8091a163f98f4746e05b
+- Comment définir les bonnes priorités lorsque plusieurs tâches importantes et urgentes entrent en concurrence ? (article réflexif, par Mirco Aso, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc80609819fc2534385591
+- Comment maintenir la qualité et la continuité d'une tâche complexe lorsque les interruptions font partie du travail ? (article réflexif, par Joël Vauché, validée, 2026-09-15) : https://chief-zinnia-fe9.notion.site/3dcf31e11ebc80ea9917f56d25e4eb08
+- SF Gestion de projet 1 (session de formation, responsables : Luciano Caronna, avec Blaise Crettol, suivie, 2025-09-30) : https://chief-zinnia-fe9.notion.site/2abf31e11ebc80b9ba34c1e136c62152
+- SF Gestion de projet 2 (session de formation, responsables : Valentin Clausen, Luciano Caronna, avec Philippe Umberti, suivie, 2025-11-06) : https://chief-zinnia-fe9.notion.site/287f31e11ebc80349a05d3fd46f315b3
+
+### Risques et imprévus
+
+Identifier les risques, adapter le plan face aux imprévus et redresser un projet en difficulté.
+
+- Managing the Unknown: A New Approach to Managing High Uncertainty and Risk in Project - Christoph H. Loch, Arnoud DeMeyer, Michael Pich (lecture individuelle, par Yacine Bensaïd, validée, 2026-03-12) : https://chief-zinnia-fe9.notion.site/321f31e11ebc80a18e48ed522870470d
+- Comment redresser un projet en difficulté ? (article réflexif, par Stefanie Santos, validée, 2026-01-28) : https://chief-zinnia-fe9.notion.site/2f6f31e11ebc80c891e2c419ff86745d
+- Comment apprendre de ces échecs (article réflexif, par Macgeorge, validée, 2025-10-23) : https://chief-zinnia-fe9.notion.site/295f31e11ebc8065846fe29ec9465ece
+
+### Méthodes agiles
+
+Les principes de l'agilité (Scrum, kanban, sprints) et leur usage pour gérer les ressources de façon dynamique.
+
+- Scrum: The Art of Doing Twice the Work in Half the Time, Jeff Sutherland & J.J. Sutherland (lecture individuelle, par Yohan Chiovetta, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc80d9a2b5d481b06ec8b5
+- Actionable Agile Metrics for Predictability: An Introduction, de Daniel S. Vacanti. (lecture individuelle, par Lionel Formaz, validée, 2026-09-16) : https://chief-zinnia-fe9.notion.site/3ddf31e11ebc8057ad3bef9d0906162b
+
+### Organiser l'équipe de projet
+
+Recruter, répartir les profils et les responsabilités, organiser les réunions, puis mentorer les autres à la gestion de projet.
+
+- Who : The A Method for hiring, Geoff Smart & Randy Street (lecture individuelle, par Julie Travelletti, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc800a956ef08dcc89f432
+- Comment gêrer un rectructement (article réflexif, par Macgeorge, validée, 2026-04-26) : https://chief-zinnia-fe9.notion.site/34ef31e11ebc80158b1fd911bcff18af
+- Comment structurer efficacement l’organisation d’un projet d’équipe (article réflexif, par Léon Besse, validée, 2026-03-06) : https://chief-zinnia-fe9.notion.site/31bf31e11ebc801bb7b4ef5b9738770b
+- Comment organiser une co-direction pour que le projet avance ? (article réflexif, par Samuel Romeira, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc80a89396fb0ee00bd3fa
+- Comment rendre les réunions d’équipe plus efficaces et orientées vers l’action (article réflexif, par Samuel Romeira, validée, 2025-10-13) : https://chief-zinnia-fe9.notion.site/28bf31e11ebc80808fe2dbd10d545caf
+- Pro en management, Burger - Helmchen et Raedersdorf (lecture individuelle, par Thiévent, validée, 2026-10-07) : https://chief-zinnia-fe9.notion.site/3f2f31e11ebc805987bce1719003530b
+
+### Motiver et gérer les conflits
+
+Donner un cadre et des objectifs motivants à l'équipe, puis gérer les conflits et les crises.
+
+- Glasl - Le modèle de la désescalade des conflits (lecture individuelle, par Loïc Matteo Favre, annoncée ou à venir, 2026-10-13) : https://chief-zinnia-fe9.notion.site/3f8f31e11ebc8084b691d22a3ebf3eb7
+- From Project Manager to Leader: Learning to Support Your Team Without Mothering Them (article réflexif, par Sonia Derouiche, validée, 2026-09-16) : https://chief-zinnia-fe9.notion.site/3ddf31e11ebc80ba9781e7d6c7038610
+- Comment lutter contre l’ingérence ? (article réflexif, par Loïc Matteo Favre, validée, 2026-09-17) : https://chief-zinnia-fe9.notion.site/3def31e11ebc80c39312d065ad0c74da
+- La gestion des conflits entre théorie et terrain (article réflexif, par Loïc Matteo Favre, annoncée ou à venir, 2026-11-10) : https://chief-zinnia-fe9.notion.site/414f31e11ebc809bae55eaf7628739a3
+
+### Piloter et rendre compte
+
+Suivre le projet avec des indicateurs, mener des projets complexes et rédiger des rapports de projet complets et professionnels.
+
+- Measure What Matters, John Doerr (lecture individuelle, par Samuel Romeira, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc802c97afeca6ebeeff43
+- Making Things Happen: Mastering Project Management - Scott Berkun (lecture individuelle, par Sonia Derouiche, validée, 2026-08-26) : https://chief-zinnia-fe9.notion.site/3c8f31e11ebc808ab099e486928247f7
+- Gestion de projet 3 (session de formation, responsables : Loïc Matteo Favre, avec Philippe Umberti, suivie, 2026-10-06) : https://chief-zinnia-fe9.notion.site/3e6f31e11ebc800495a5c6468225f67b
+- Construire des tableaux de bords vraiment utiles, Marie-Hélène Millie-Timbal (lecture individuelle, par Thiévent, en cours, 2026-12-07) : https://chief-zinnia-fe9.notion.site/42ff31e11ebc80df9675cb54eb91fa43
+
+### Outils de suivi
+
+Les plateformes de suivi (Notion, Teams…) puis les logiciels professionnels de gestion de projet (MS Project ou autre).
+
+- Comment utiliser mes outils de planification et de gestion des tâches de manière plus complète et plus utile pour réellement piloter mon projet ? (article réflexif, par Arthur De Meuron, validée, 2026-09-21) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc8091a839ed270e4b9b74
+
+### Autres ressources de la compétence
+
+Rattachées à la compétence, mais rangées dans aucune branche.
+
+- L’entreprise parfaite existe-t-elle, ou faut-il continuer de swiper ? (article réflexif, par Sonia Derouiche, validée, 2026-10-23) : https://chief-zinnia-fe9.notion.site/402f31e11ebc800f8ddad1a23b030031
+
+## Compétence 4 : Stratégie d’entreprise
+
+### Analyser l'environnement
+
+Lire ce qui entoure l'entreprise (tendances, concurrents, parties prenantes, éthique) avec le PESTEL, la veille et le benchmark.
+
+- Benchmarking: The Search for Industry Best Practices (édition 2024) (lecture individuelle, par Lionel Formaz, Valentin Clausen, Joël Vauché, validée, 2026-03-07) : https://chief-zinnia-fe9.notion.site/31cf31e11ebc80d4a325fa34bb15a1ab
+- The Zero Marginal Cost Society – Jeremy Rifkin (lecture individuelle, par Arthur De Meuron, validée, 2025-12-17) : https://chief-zinnia-fe9.notion.site/2ccf31e11ebc806a9b8ac9618216b795
+
+### Positionnement stratégique
+
+Choisir où jouer et comment gagner : SWOT, cinq forces de Porter, facteurs clés de succès, blue ocean, puis comparer les choix stratégiques.
+
+- Playing to Win— A.G. Lafley & Roger Martin (lecture individuelle, par Abdulla Ahmadi, validée, 2026-09-21) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc80b89cd4d1d740fe217a
+- Playing to Win, A.G. Lafley,Roger L. Martin (lecture individuelle, par Macgeorge, validée, 2026-09-24) : https://chief-zinnia-fe9.notion.site/3e5f31e11ebc80328eaee5a577312479
+- Zero to One – Peter Thiel (lecture individuelle, par Abdulla Ahmadi, validée, 2026-03-16) : https://chief-zinnia-fe9.notion.site/325f31e11ebc807ebfb9ffbd38c6e071
+- Existing alongside a near-monopoly (article réflexif, par Patrick Dias, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc80d18a2de32de9fb73d3
+- Comment valoriser correctement son travail (article réflexif, par Macgeorge, validée, 2025-12-05) : https://chief-zinnia-fe9.notion.site/2c0f31e11ebc80ac8bbec5c9659e1552
+- Analyser Pablo Escobar à travers la stratégie et l’action entrepreneuriale (article réflexif, par Abdulla Ahmadi, validée, 2025-09-24) : https://chief-zinnia-fe9.notion.site/278f31e11ebc809d965afbe4bcb8c1d8
+- SF Stratégie d’entreprise (session de formation, responsables : Lionel Formaz, avec Vincent Grèzes, suivie, 2026-12-02) : https://chief-zinnia-fe9.notion.site/41af31e11ebc803ea86dd2ec7f7c5f86
+- Your Strategy need a Strategy, Martin Reeves (lecture individuelle, par Noa Reynard, Sonia Derouiche, Abdulla Ahmadi, validée, 2026-11-17) : https://chief-zinnia-fe9.notion.site/41bf31e11ebc805d9374d7aa954ab52c
+
+### Chaîne de valeur
+
+Comprendre les activités qui créent la valeur, de l'approvisionnement à la livraison (value chain, supply chain, logistique).
+
+- La chaîne de valeur de Porter, Xavier Robben (lecture individuelle, par Julie Travelletti, validée, 2026-01-22) : https://chief-zinnia-fe9.notion.site/2f0f31e11ebc8068b6b1cdf33dc73f88
+- Supply chain management, Rémy Le Moigne (lecture individuelle, par Samuel Romeira, Léon Besse, Patrick Dias, validée, 2026-04-06) : https://chief-zinnia-fe9.notion.site/33af31e11ebc805287c9da3f493a00f4
+- Global value chains and devloppement de Gary Gereffi (lecture individuelle, par Valentin Clausen, validée, 2026-04-08) : https://chief-zinnia-fe9.notion.site/33cf31e11ebc80889e8dc6b1e4b5c355
+
+### Gestion des processus
+
+Décrire, mesurer et améliorer les processus pour une qualité constante (BPM, QMS, normes ISO).
+
+- Fundamentals of Business Process Management, Marlon Dumas, Marcello La Rosa, Jan Mendling, Hajo A. Reijers. (lecture individuelle, par Lionel Formaz, validée, 2026-03-12) : https://chief-zinnia-fe9.notion.site/321f31e11ebc801d826bc7c8e48c6ede
+- Manager vraiment par la qualité – Michel Bellaïche (lecture individuelle, par Patrick Dias, en cours, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc80d7bcc3c2fba9153a4a
+
+### Innovation stratégique
+
+Faire de l'innovation un levier de la stratégie : nouveaux modèles économiques, ruptures, créer un marché.
+
+- BD Modèles économiques de demain, Christophe Sempels (lecture individuelle, par Stefanie Santos, validée, 2025-10-11) : https://chief-zinnia-fe9.notion.site/289f31e11ebc808bbe20d29270503e07
+- La révolution Google, John Battelle (lecture individuelle, par Yohan Chiovetta, validée, 2025-12-19) : https://chief-zinnia-fe9.notion.site/2cef31e11ebc8093a76ae1515814f61d
+- Le modèle Google, Bernard Girard (lecture individuelle, par Lionel Formaz, validée, 2025-12-02) : https://chief-zinnia-fe9.notion.site/2bdf31e11ebc80f9999aec872faec66c
+- Free Game, Virgil Abloh (lecture individuelle, par Loïc Matteo Favre, validée, 2026-04-08) : https://chief-zinnia-fe9.notion.site/33cf31e11ebc80ffaa4ecdc9c3e91a9b
+- 10 Leçons iconoclastes pour réussir, Richard Branson (lecture individuelle, par Mirco Aso, validée, 2025-12-05) : https://chief-zinnia-fe9.notion.site/2c0f31e11ebc807e9c8fffd6a93de37f
+
+### Scénarios et risques
+
+Construire plusieurs options face à l'incertitude, analyser les risques stratégiques et en tirer un plan d'action.
+
+- Good Strategy / Bad Strategy de Richard P.Rumelt (lecture individuelle, par Valentin Clausen, Abdulla Ahmadi, Yacine Bensaïd, validée, 2025-11-03) : https://chief-zinnia-fe9.notion.site/2a0f31e11ebc80a783b7ff2465bf592b
+- The art of the long view, Peter Schwartz (lecture individuelle, par Samuel Romeira, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc80198702e43f16421958
+- How can PMT choose its next pivot, in particular its next customer segment, while keeping a coherent strategic positioning? (article réflexif, par Thiévent, validée, 2026-09-09) : https://chief-zinnia-fe9.notion.site/3d6f31e11ebc8073aa1bfd93b54a14c1
+- Comment structurer une stratégie viable pour un projet événementiel ambitieux malgré une forte incertitude financière et organisationnelle ? (article réflexif, par Yacine Bensaïd, validée, 2026-04-21) : https://chief-zinnia-fe9.notion.site/349f31e11ebc802cba29f1893fb53a0e
+- Your Strategy need a Strategy, Martin Reeves (lecture individuelle, par Noa Reynard, Sonia Derouiche, Abdulla Ahmadi, validée, 2026-11-17) : https://chief-zinnia-fe9.notion.site/41bf31e11ebc805d9374d7aa954ab52c
+
+### Modèles organisationnels
+
+Les bases de l'organisation et de la gouvernance, puis les modèles hiérarchique, matriciel, holacratique ou libéré, testés en Team Company.
+
+- Reinventing Organizations, Laloux (lecture individuelle, par Julie Travelletti, en cours, 2026-09-04) : https://chief-zinnia-fe9.notion.site/3d1f31e11ebc802fbadbdb0dfaaca51a
+- L’entreprise libérée d’Isaac Getz (lecture individuelle, par Luciano Caronna, validée, 2026-10-12) : https://chief-zinnia-fe9.notion.site/3f7f31e11ebc802e885eebfa42d159aa
+- Comprendre l’holacracy : Dépasser les idées reçues et transformer la gouvernance - Dennis WITTROCK (lecture individuelle, par Noa Reynard, Mirco Aso, Loïc Matteo Favre, validée, 2026-09-16) : https://chief-zinnia-fe9.notion.site/3ddf31e11ebc80febe72f5a2bc722064
+- Accélérez, John Kotter (lecture individuelle, par Macgeorge, validée, 2025-12-05) : https://chief-zinnia-fe9.notion.site/2c0f31e11ebc801ba230f94d257d809c
+- L’entreprise parfaite existe-t-elle, ou faut-il continuer de swiper ? (article réflexif, par Sonia Derouiche, validée, 2026-10-23) : https://chief-zinnia-fe9.notion.site/402f31e11ebc800f8ddad1a23b030031
+
+### Pilotage de la performance
+
+Suivre la performance avec des KPI et un balanced scorecard, et piloter des plans stratégiques soutenables entre opérationnel et stratégique.
+
+- Customer Feedback Strategy: The Only Guide You'll Ever Need, Scott Tousley (lecture individuelle, par Yohan Chiovetta, validée, 2025-12-19) : https://chief-zinnia-fe9.notion.site/2cef31e11ebc80ae9d14e932d7d04d51
+- Making Things Happen: Mastering Project Management - Scott Berkun (lecture individuelle, par Sonia Derouiche, validée, 2026-08-26) : https://chief-zinnia-fe9.notion.site/3c8f31e11ebc808ab099e486928247f7
+- Confessions d’un entrepreneur…pas comme les autres (lecture individuelle, par Loïc Matteo Favre, validée, 2025-12-01) : https://chief-zinnia-fe9.notion.site/27df31e11ebc80aa88f7e2df1f4a9fbb
+
+## Compétence 5 : Marketing et vente
+
+### Comprendre le client
+
+Cerner les besoins et les comportements d'achat, avec des données de terrain, et décider en partant du client.
+
+- Psycho Marketing attirer et fideliser encore plus de clients, Stefan Lendi (lecture individuelle, par Lionel Formaz, validée, 2025-12-02) : https://chief-zinnia-fe9.notion.site/2bdf31e11ebc803abec3efcc03820595
+- Comment intégrer et répondre aux besoins de clients issus d’une autre communauté? (article réflexif, par Sonia Derouiche, validée, 2026-01-05) : https://chief-zinnia-fe9.notion.site/2dff31e11ebc8050924cd1870e162bd5
+- Mapping Experiences (2e édition), James Kalbach (lecture individuelle, par Lionel Formaz, validée, 2026-11-29) : https://chief-zinnia-fe9.notion.site/427f31e11ebc80fd8827d9cda301393a
+- SF English & Marketing 2 (session de formation, responsables : Mirco Aso, Macgeorge, avec Beverly Todeschini, Monica Zumstein, suivie, 2025-12-02) : https://chief-zinnia-fe9.notion.site/292f31e11ebc80b59aeae9a25eb10c29
+
+### Marché et positionnement
+
+Segmentation, taille de marché, USP, marketing stratégique (Porter, Kotler), analyse de la concurrence et positionnement clair.
+
+- Stratégie océan bleu de W. Chan Kim et Renée Mauborgne (lecture individuelle, par Arthur De Meuron, validée, 2025-10-04) : https://chief-zinnia-fe9.notion.site/285f31e11ebc8072a23bc68d975a6d33
+- Marketing 3.0,Philip Kotler (lecture individuelle, par Joël Vauché, validée, 2025-09-24) : https://chief-zinnia-fe9.notion.site/278f31e11ebc803ba356f0167a781905
+- Marketing stratégique et opérationnel, La démarche marketing dans une perspective responsable. Jean-Jacques Lambin, Chantal De Moerloose, Nicolas Kervyn (lecture individuelle, par Arthur De Meuron, validée, 2026-05-12) : https://chief-zinnia-fe9.notion.site/35ef31e11ebc806f88d4ed0bcc1bcab4
+- The Purple Cow, Seth Godin (lecture individuelle, par Noa Reynard, validée, 2025-11-04) : https://chief-zinnia-fe9.notion.site/27cf31e11ebc80d98593da4505ade7b6
+- Zag, Marty Neumeier (lecture individuelle, par Julie Travelletti, validée, 2026-09-04) : https://chief-zinnia-fe9.notion.site/3d1f31e11ebc8052b44ac0390627a5f8
+- Marketing B to B Marc Diviné (lecture individuelle, par Mirco Aso, validée, 2026-09-22) : https://chief-zinnia-fe9.notion.site/3e3f31e11ebc80f5b74acca38c1a6f71
+- Comment innover sur un marché déjà saturé ? (article réflexif, par Patrick Dias, validée, 2025-11-28) : https://chief-zinnia-fe9.notion.site/2b9f31e11ebc80f7a472c6a62bb15e28
+- Lancement Immunotec Suisse (conférence) (lecture individuelle, par Joël Vauché, validée, 2026-03-10) : https://chief-zinnia-fe9.notion.site/31ff31e11ebc8025b060ee18270d1fba
+
+### Plan marketing
+
+Le marketing mix (4P), puis un plan marketing complet avec son budget et ses indicateurs de performance.
+
+- La boîte à outils du responsable marketing, Nathalie Van Laethem, Yvelise Lebon, Béatrice Durand-Mégret (lecture individuelle, par Stefanie Santos, Mirco Aso, Patrick Dias, Abdulla Ahmadi, validée, 2026-01-28) : https://chief-zinnia-fe9.notion.site/2f6f31e11ebc80238849c76ef171bd4f
+- La boîte à outils du responsable marketing, Nathalie Van Laethem, Yvelise Lebon, Béatrice Durand-Mégret (lecture individuelle, par Macgeorge, validée, 2025-11-03) : https://chief-zinnia-fe9.notion.site/2f6f31e11ebc80238849c76ef171bd4f
+- Le Marketing en action, Gilbert Rock, Marie-Josée Ledoux, Sylvie Trudel (lecture individuelle, par Julie Travelletti, validée, 2025-10-18) : https://chief-zinnia-fe9.notion.site/290f31e11ebc80fa8d82efdadcbe33d0
+- Marc Vandercammen : Marketing - L’essentiel pour comprendre, décider, agir (lecture individuelle, par Noa Reynard, validée, 2026-01-30) : https://chief-zinnia-fe9.notion.site/2f8f31e11ebc8091b863ebd5e31040b2
+- Marketing insights from A-Z - 80 (lecture individuelle, par Valentin Clausen, validée, 2026-02-24)
+- De l’intuition à la méthode : structurer une stratégie marketing grâce aux 4P (article réflexif, par Samuel Romeira, validée, 2025-11-11) : https://chief-zinnia-fe9.notion.site/2a8f31e11ebc80d89b5ed87a32bd099a
+- How can you maximise your marketing reach while minimising your budget ? (article réflexif, par Valentin Clausen, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc80d39f17df9d3c876e4c
+- How do you build and execute a marketing plan for a first nighttime event with no advertising budget? (article réflexif, par Yacine Bensaïd, validée, 2026-11-16) : https://chief-zinnia-fe9.notion.site/41af31e11ebc806d9e1af35763f04552
+
+### Prix
+
+Fixer un prix et tester des techniques de pricing.
+
+- Thomas Nagle, John Hogan & Joseph Zale, The Strategy and Tactics of Pricing (5e éd., 2009) (lecture individuelle, par Valentin Clausen, Yohan Chiovetta, Patrick Dias, validée, 2026-09-15) : https://chief-zinnia-fe9.notion.site/3dcf31e11ebc80f98321d37ddb557f45
+
+### Marque
+
+Branding et proposition de valeur, puis créer une marque et une identité visuelle, et construire sa réputation.
+
+- Branding management,Georges Lewi, Jérôme Lacoeuilhe (lecture individuelle, par Stefanie Santos, en cours, 2026-04-28) : https://chief-zinnia-fe9.notion.site/350f31e11ebc80318999c9380091c6a4
+- Building a StoryBrand — Donald Miller (lecture individuelle, par Abdulla Ahmadi, validée, 2026-09-21) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc8006a02af1debf56c911
+- Le story-telling en marketing de Seth Godin (lecture individuelle, par Arthur De Meuron, validée, 2025-10-05) : https://chief-zinnia-fe9.notion.site/285f31e11ebc802a9199d9bb1ad6b310
+- Et si je me vendais mieux ! Sylvie Protassieff (lecture individuelle, par Stefanie Santos, Arthur De Meuron, Luciano Caronna, validée, 2025-10-11) : https://chief-zinnia-fe9.notion.site/289f31e11ebc80e0898de32537bd85c0
+- Un nom peut-il vraiment faire réussir un projet ? (article réflexif, par Yohan Chiovetta, validée, 2025-12-19) : https://chief-zinnia-fe9.notion.site/2cef31e11ebc809492f1f4a80c5da47f
+- Why has PimpMyTable sold neither rentals nor “turnkey” services, and is brand architecture the right first lever? (article réflexif, par Joël Vauché, validée, 2026-10-13) : https://chief-zinnia-fe9.notion.site/3f8f31e11ebc8053bb03d979cfc1c841
+- Comment se crée une réputation de professionnel lorsqu’on lance un projet ? (article réflexif, par Patrick Dias, validée, 2026-03-24) : https://chief-zinnia-fe9.notion.site/32df31e11ebc8098a93bf0e27a7d8447
+- Comment developper un concept et une statégie pour un évènement festif (article réflexif, par Macgeorge, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc803d9697e06139a1087e
+- Propriété intellectuelle. Précis de droit suisse, Ivan Cherpillod (lecture individuelle, par Lionel Formaz, validée, 2026-12-02) : https://chief-zinnia-fe9.notion.site/42af31e11ebc805e9acfc996b30295df
+
+### Communication et canaux
+
+Construire un customer journey et mener des campagnes en ligne et hors ligne, jusqu'aux actions marketing significatives.
+
+- Hacking Growth, Sean Ellis et Morgan Brown (lecture individuelle, par Yacine Bensaïd, Abdulla Ahmadi, Valentin Clausen, validée, 2026-02-24) : https://chief-zinnia-fe9.notion.site/311f31e11ebc80e4ac1bc863c777765e
+- DotCom Secrets, Russell Brunson (lecture individuelle, par Lionel Formaz, validée, 2026-03-09) : https://chief-zinnia-fe9.notion.site/31ef31e11ebc808c8cd4f9c841072c29
+- Le marketing digital tout-en-un pour les Nuls (lecture individuelle, par Valentin Clausen, validée, 2025-09-28) : https://chief-zinnia-fe9.notion.site/27cf31e11ebc80ee8d5ae0f07384090b
+- Socialnomics de Erik Qualman (lecture individuelle, par Loïc Matteo Favre, validée, 2026-02-16) : https://chief-zinnia-fe9.notion.site/30af31e11ebc801f81b6c2c643bb3e1c
+- Integrated Marketing Communications - Philip Kitchen & Patrick de Pelsmacker (lecture individuelle, par Sonia Derouiche, validée, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc80f38560e11511477c40
+- Le guide de la communication sans risque, Merav Griguer, Vincent Ducrey (lecture individuelle, par Patrick Dias, validée, 2026-03-04) : https://chief-zinnia-fe9.notion.site/319f31e11ebc80468396fb17d0df7c9f
+- Propaganda: Comment manipuler l’opinion en démocratie, Edward Bernays (lecture individuelle, par Sonia Derouiche, validée, 2025-09-28) : https://chief-zinnia-fe9.notion.site/27cf31e11ebc80198d0ef57aae0f438b
+- The Tipping Point: Malcolm Gladwell (lecture individuelle, par Macgeorge, validée, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc80fdb82dc4876b6362fb
+- Comment être actif sur LinkedIn? (article réflexif, par Luciano Caronna, validée, 2025-09-23) : https://chief-zinnia-fe9.notion.site/277f31e11ebc80d888f1e0650d04080d
+- SF English and Marketing (session de formation, responsables : Mirco Aso, Macgeorge, avec Beverly Todeschini, Monica Zumstein, suivie, 2025-11-04) : https://chief-zinnia-fe9.notion.site/27cf31e11ebc8096a9bfef22227730f0
+- SF English et marketing (session de formation, responsables : Macgeorge, Mirco Aso, suivie, 2026-03-24) : https://chief-zinnia-fe9.notion.site/309f31e11ebc80168b88cd2a26176af9
+- Mapping Experiences (2e édition), James Kalbach (lecture individuelle, par Lionel Formaz, validée, 2026-11-29) : https://chief-zinnia-fe9.notion.site/427f31e11ebc80fd8827d9cda301393a
+
+### Vendre et négocier
+
+Approcher les clients et préparer les rendez-vous, argumenter (méthode CAB), négocier et mener une démarche commerciale qui génère des ventes.
+
+- The way of the wolf- Jordan Belfort (lecture individuelle, par Joël Vauché, validée, 2026-02-27) : https://chief-zinnia-fe9.notion.site/314f31e11ebc80f2a0fbd081bc63e824
+- The Psychology of Persuasion & The Matthew Effect (lecture individuelle, par Loïc Matteo Favre, validée, 2026-09-17) : https://chief-zinnia-fe9.notion.site/3def31e11ebc80d18232f6e833b08836
+- Comment ma posture commerciale influence-t-elle ma manière d’adapter ma prospection aux différents profils de clients B2B ? (article réflexif, par Julie Travelletti, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc805da8d0f214297cd9b7
+- Comment lever ce blocage invisible qui limite mon passage à l’action dans mes activités entrepreneuriales, marketing, commerciales et relationnelles ? (article réflexif, par Stefanie Santos, en cours, 2026-01-28) : https://chief-zinnia-fe9.notion.site/2f6f31e11ebc8064bf9dedb3563c5759
+- SF English & Marketing 2 (session de formation, responsables : Mirco Aso, Macgeorge, avec Beverly Todeschini, Monica Zumstein, suivie, 2025-12-02) : https://chief-zinnia-fe9.notion.site/292f31e11ebc80b59aeae9a25eb10c29
+
+### Relation client
+
+Suivre et fidéliser les clients, même dans les situations difficiles, avec un CRM.
+
+- Customer Feedback Strategy: The Only Guide You'll Ever Need, Scott Tousley (lecture individuelle, par Yohan Chiovetta, validée, 2025-12-19) : https://chief-zinnia-fe9.notion.site/2cef31e11ebc80ae9d14e932d7d04d51
+
+## Compétence 6 : Finance d’entreprise
+
+### Comptabilité
+
+Partie double, écritures et plan comptable, puis tenir la comptabilité complète d'un projet : facturation, paiements, clôture, bilan et compte de résultat.
+
+- Introduction à la comptabilité : bilan, compte de résultat, journal : théorie et exercices, Rémy Bucheler (lecture individuelle, par Noa Reynard, validée, 2025-10-17) : https://chief-zinnia-fe9.notion.site/28ff31e11ebc804bb34ec916e9bcb51d
+- Comptabilité Générale, Michel Calderara (lecture individuelle, par Stefanie Santos, en cours, 2026-01-28) : https://chief-zinnia-fe9.notion.site/2f6f31e11ebc80b596b7e29b0c019b70
+- SF Comptabilité (session de formation, responsables : Arthur De Meuron, Lionel Formaz, avec Maria-Pia Vullyamoz, suivie, 2025-10-07) : https://chief-zinnia-fe9.notion.site/277f31e11ebc808fb6cfe1103c3c7d7c
+- SF Comptabilité partie 2 (session de formation, responsables : Lionel Formaz, Arthur De Meuron, avec Maria-Pia Vullyamoz, suivie, 2025-10-28) : https://chief-zinnia-fe9.notion.site/288f31e11ebc80cd9c91ef8dc51a31dd
+- SF Comptabilité partie 3 (session de formation, responsables : Lionel Formaz, Arthur De Meuron, avec Maria-Pia Vullyamoz, suivie, 2025-11-11) : https://chief-zinnia-fe9.notion.site/292f31e11ebc80caa087d03ffe0dd884
+- Comptabilité financière 1, Carlen, Gianini et Riniker (2025) (lecture individuelle, par Léon Besse, Julie Travelletti, Macgeorge, Arthur De Meuron, validée, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80f98e00df0c426679fd
+- SF Finance (session de formation, responsables : Noa Reynard, avec Maria-Pia Vullyamoz, suivie, 2026-11-25) : https://chief-zinnia-fe9.notion.site/414f31e11ebc80669a6fc0d0fcf5de12
+
+### Cadre juridique et fiscal
+
+Formes juridiques suisses et responsabilité financière, parties prenantes, bases de l'impôt, de la TVA et des assurances sociales.
+
+- Comptabilité financière 1, Carlen, Gianini et Riniker (2025) (lecture individuelle, par Léon Besse, Julie Travelletti, Macgeorge, Arthur De Meuron, validée, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80f98e00df0c426679fd
+- SF Finance (session de formation, responsables : Noa Reynard, avec Maria-Pia Vullyamoz, suivie, 2026-11-25) : https://chief-zinnia-fe9.notion.site/414f31e11ebc80669a6fc0d0fcf5de12
+
+### Budget et trésorerie
+
+Construire et suivre un budget de projet, suivre les flux de trésorerie et prévoir les besoins financiers à court et moyen terme.
+
+- Faire un budget : entre prévision, incertitude et prise de décision dans un projet entrepreneurial (article réflexif, par Valentin Clausen, validée, 2026-03-18) : https://chief-zinnia-fe9.notion.site/327f31e11ebc8095b967d4fa168a3609
+- Comment gérer les premiers revenus des projets pour éviter les pertes ? (article réflexif, par Mirco Aso, validée, 2025-12-02) : https://chief-zinnia-fe9.notion.site/2bdf31e11ebc8035b103f894eb5d1d78
+- SF Prévision financière (session de formation, responsables : Noa Reynard, avec Lionel Emery, suivie, 2026-11-10) : https://chief-zinnia-fe9.notion.site/410f31e11ebc80a99530e792b0bde2be
+
+### Analyse financière
+
+Lire les états financiers et les ratios : cash-flow, ROI, liquidité, rentabilité, marge, EBIT, endettement.
+
+- Les 5 clés pour parler de finance (lecture individuelle, par Luciano Caronna, validée, 2025-12-18) : https://chief-zinnia-fe9.notion.site/2cdf31e11ebc80239fe1ef55a83cbdbe
+- Financial Intelligence for Entrepreneurs, Berman & Knight (lecture individuelle, par Yohan Chiovetta, Thiévent, Lionel Formaz, validée, 2026-11-30) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc80cf9dadfd34fa1f1d9f
+- which simple financial indicators can actually help a beginner entrepreneur clarify their assumptions, test the viability of their model, and make a more informed go / no-go decision on an early-stage project? (article réflexif, par Yohan Chiovetta, validée, 2026-04-23) : https://chief-zinnia-fe9.notion.site/34bf31e11ebc8024b702c9024df0788d
+- Comment analyser une entreprise cotée en bourse? (article réflexif, par Luciano Caronna, validée, 2026-09-17) : https://chief-zinnia-fe9.notion.site/3def31e11ebc8052a8c4e626f31121b9
+- How can tools and theories from the entrepreneurial world be applied to the context of the Swiss Army? (article réflexif, par Loïc Matteo Favre, validée, 2026-02-03) : https://chief-zinnia-fe9.notion.site/2fcf31e11ebc8004a304cb60b7a16a36
+- The Personal MBA, Josh Kaufman (lecture individuelle, par Abdulla Ahmadi, validée, 2026-03-15) : https://chief-zinnia-fe9.notion.site/324f31e11ebc805a87dcdc0b1d38850a
+- SF Finance d’entreprise (session de formation, responsables : Arthur De Meuron, Lionel Formaz, avec Maria-Pia Vullyamoz, suivie, 2026-05-20) : https://chief-zinnia-fe9.notion.site/309f31e11ebc80e59bbdff0e12c5d24a
+
+### Investir et se financer
+
+Choisir un investissement selon ses indicateurs, et trouver l'argent : fonds propres, prêts, investisseurs, levée de fonds.
+
+- Lever des fonds : comprendre et maîtriser toutes les étapes (lecture individuelle, par Valentin Clausen, validée, 2025-10-12) : https://chief-zinnia-fe9.notion.site/28af31e11ebc80cd8418cdb1d3baae33
+- De quelle manière financer son projet ? (article réflexif, par Abdulla Ahmadi, validée, 2025-10-28) : https://chief-zinnia-fe9.notion.site/29af31e11ebc80879890d0753a012fc1
+- Forum de la création d’entreprises du canton du Valais 2025 (conférence) (lecture individuelle, par Joël Vauché, Julie Travelletti, Lionel Formaz, validée, 2025-09-23) : https://chief-zinnia-fe9.notion.site/277f31e11ebc802d8db8c64316b00b9a
+- Investing in AI for an accounting product: how to decide, fund, and price it so the investment pays off? (article réflexif, par Sonia Derouiche, validée, 2026-10-12) : https://chief-zinnia-fe9.notion.site/3f7f31e11ebc80c9b3e7f87c49c76469
+- Adaptive Markets, Andrew w. LO (lecture individuelle, par Stefanie Santos, Macgeorge, Mirco Aso, Pierrick Bitz, validée, 2026-04-28) : https://chief-zinnia-fe9.notion.site/350f31e11ebc80faa3aefb76d95a67d6
+- The Truth About Money (4th edition) - Ric Edelman (lecture individuelle, par Sonia Derouiche, validée, 2026-01-06) : https://chief-zinnia-fe9.notion.site/2e0f31e11ebc80a5ad78d793cb1b3b11
+
+### Pilotage financier
+
+Planifier des scénarios financiers, relier le plan financier aux opérations et à la stratégie, tenir les finances d'un projet ou d'une start-up sur la durée.
+
+- Lean office, lean administration de Marc Babic (lecture individuelle, par Macgeorge, validée, 2026-03-01) : https://chief-zinnia-fe9.notion.site/316f31e11ebc80788102e5a9c7e4a6b0
+
+### Prix et revenus
+
+Fixer un prix, valoriser son travail et répartir les premiers revenus.
+
+- Comment valoriser correctement son travail (article réflexif, par Macgeorge, validée, 2025-12-05) : https://chief-zinnia-fe9.notion.site/2c0f31e11ebc80ac8bbec5c9659e1552
+- How much is a Google review worth, and how much can we charge for it? (article réflexif, par Léon Besse, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc8000b657f1d3ef343110
+
+## Compétence 7 : Statistiques et gestion des données
+
+### Données et cycle de vie
+
+Les enjeux de la digitalisation des données, leur cycle de vie, la découverte de connaissances (KDD) et la protection des données.
+
+- La protection des données personnelles en 100 questions réponses, Raimondo Laurane (lecture individuelle, par Julie Travelletti, Noa Reynard, Samuel Romeira, validée, 2025-12-04) : https://chief-zinnia-fe9.notion.site/29cf31e11ebc80bebaceca505ac79174
+
+### Collecter et structurer
+
+Collecter des données (enquêtes, études de marché, ventes) et les structurer dans un tableur.
+
+- Comment identifier les attentes des joueurs pour créer des maps Fortnite qui répondent réellement à leurs besoins ? (article réflexif, par Abdulla Ahmadi, validée, 2026-03-03) : https://chief-zinnia-fe9.notion.site/318f31e11ebc8041b666fdb9cdee6a98
+
+### Statistique descriptive
+
+Moyenne, médiane, écart type, analyse univariée et bivariée, principaux tests, et la structure d'un rapport statistique.
+
+- Statistiques pour l’économie et la gestion - David R. Anderson (lecture individuelle, par Sonia Derouiche, validée, 2026-01-05) : https://chief-zinnia-fe9.notion.site/2dff31e11ebc8088aa04fbc039e7bb0c
+- SF Statistique (session de formation, responsables : Stefanie Santos, Patrick Dias, suivie, 2026-04-28) : https://chief-zinnia-fe9.notion.site/309f31e11ebc80508e18df000cd4e321
+
+### Explorer et visualiser
+
+Analyse exploratoire (EDA) avec l'IA générative, tableaux de bord pour suivre les données d'un projet.
+
+- Exploratory Data Analysis, John W. Tukey (lecture individuelle, par Yohan Chiovetta, Julie Travelletti, Macgeorge, validée, 2026-03-23) : https://chief-zinnia-fe9.notion.site/32cf31e11ebc80bc8758fb4e717d2080
+- Storytelling with Data, Cole Nussbaumer Knaflic (lecture individuelle, par Yohan Chiovetta, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc806c8831c5293ff90b82
+
+### Prédire
+
+Statistical learning et apprentissage automatique (régression, random forest, k-means), prédictions avec l'IA générative.
+
+- An Introduction to Statistical Learning (lecture individuelle, par Abdulla Ahmadi, validée, 2026-09-21) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc8010b820f09478b7dbc9
+- SF Statistique Semestre 3 (session de formation, responsables : Mirco Aso, avec Riccardo Bonazzi, suivie, 2026-12-01) : https://chief-zinnia-fe9.notion.site/42af31e11ebc809c8edff2e54b438687
+
+### Données non structurées
+
+Analyser du texte (analyse de sentiment, topic modeling) et mêler données structurées et non structurées.
+
+- Everybody Lies, Seth Stephens-Davidowit (lecture individuelle, par Patrick Dias, en cours, 2026-12-16) : https://chief-zinnia-fe9.notion.site/438f31e11ebc8098b737f9dd61ebf477
+
+### Science des données
+
+Maîtriser des outils de science des données, éviter les biais statistiques, analyser un CRM et en tirer des recommandations.
+
+- Data science for Business, Tom Fawcett (lecture individuelle, par Samuel Romeira, validée, 2025-11-26) : https://chief-zinnia-fe9.notion.site/2b7f31e11ebc800ea316ebc0b86f77d0
+- Big Data, Small Data, Stupid Data - Antoine Denois (lecture individuelle, par Sonia Derouiche, validée, 2025-11-26) : https://chief-zinnia-fe9.notion.site/2b7f31e11ebc807390edf392d707e511
+- Everybody Lies, Seth Stephens-Davidowit (lecture individuelle, par Patrick Dias, en cours, 2026-12-16) : https://chief-zinnia-fe9.notion.site/438f31e11ebc8098b737f9dd61ebf477
+- SF Statistique Semestre 3 (session de formation, responsables : Mirco Aso, avec Riccardo Bonazzi, suivie, 2026-12-01) : https://chief-zinnia-fe9.notion.site/42af31e11ebc809c8edff2e54b438687
+
+## Compétence 8 : Apprendre à apprendre
+
+### Plan d'apprentissage
+
+LCI et journal d'apprentissage, plan d'apprentissage personnel, LCE, jusqu'au plan de développement des compétences de l'équipe.
+
+- Ultralearning, Scott H. Young (lecture individuelle, par Patrick Dias, validée, 2026-05-19) : https://chief-zinnia-fe9.notion.site/365f31e11ebc807db3f8c501b10121e6
+- Comment mettre en place concrètement les apprentissages clés ? (article réflexif, par Mirco Aso, validée, 2026-03-08) : https://chief-zinnia-fe9.notion.site/31df31e11ebc80cdbe93cc21d9bf1020
+
+### Se connaître comme apprenant
+
+Ses forces et faiblesses d'apprenant, son style d'apprentissage, son auto-évaluation et sa motivation à apprendre.
+
+- Thinking Fast and Slow, Daniel Kahneman (lecture individuelle, par Stefanie Santos, en cours, 2026-04-28) : https://chief-zinnia-fe9.notion.site/350f31e11ebc80658fc2dea3cb9515ea
+- La procrastination (article réflexif, par Valentin Clausen, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc807d9d7bc59e267c4118
+- Comment vaincre la routine ? (article réflexif, par Patrick Dias, validée, 2025-10-28) : https://chief-zinnia-fe9.notion.site/29af31e11ebc80d19b5fc55e9e53632d
+- Comprendre ce que je rend quand j’utilise l’IA (article réflexif, par Joël Vauché, validée, 2026-11-11) : https://chief-zinnia-fe9.notion.site/415f31e11ebc80a3b5b5d5e2bc8aa9e7
+- SF IA (session de formation, responsables : Arthur De Meuron, avec Guillaume Tschupp, suivie, 2026-12-09) : https://chief-zinnia-fe9.notion.site/431f31e11ebc80dc9530d6c9e835270a
+
+### Dialogue et feedback
+
+Suspendre son jugement, écouter avec bienveillance, dialoguer de façon constructive, donner et recevoir des feedbacks.
+
+- The art of thinking together, Isaacs (lecture individuelle, par Samuel Romeira, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc804b828fc95c9958bebb
+
+### Apprendre en équipe
+
+Les théories de l'apprentissage en équipe, les choix d'apprentissage collectifs, accompagner une équipe et diriger un apprentissage collaboratif.
+
+- Construire les compétences individuelles et collectives, Guy LeBoterf (lecture individuelle, par Noa Reynard, en cours, 2026-07-30) : https://chief-zinnia-fe9.notion.site/3adf31e11ebc806aab2aca1b39517d2e
+
+### Partager les connaissances
+
+Ramener des connaissances de l'extérieur pour nourrir l'équipe et tester des outils de knowledge management.
+
+- The Knowledge Creating Company, Nonaka & Takeuchi (lecture individuelle, par Léon Besse, validée, 2026-09-17) : https://chief-zinnia-fe9.notion.site/3def31e11ebc8070a42fedee4c699f35
+- Comment améliorer l’impact des Lectures Individuelles (article réflexif, par Léon Besse, validée, 2025-11-14) : https://chief-zinnia-fe9.notion.site/2abf31e11ebc8006a50af2057dac3f84
+
+### Apprendre par l'action
+
+Les birth givings et le 24h client, l'action comme moyen d'apprendre, jusqu'aux résultats mesurables en mandat.
+
+Aucune ressource pour l'instant.
+
+### Pensée systémique
+
+Combiner des théories comme la cinquième discipline de Senge pour résoudre des problèmes complexes.
+
+- Fifth discipline, Peter Senge (lecture individuelle, par Thiévent, validée, 2026-09-09) : https://chief-zinnia-fe9.notion.site/306f31e11ebc80c089b5e6681892de05
+
+## Compétence 9 : Créativité et innovation
+
+### Générer des idées
+
+Brainstorming et techniques de créativité, partir d'une contrainte ou d'une opportunité, puis trier les idées selon des critères.
+
+- The Medici Effect, Frans Johansson (lecture individuelle, par Julie Travelletti, Sonia Derouiche, Noa Reynard, validée, 2026-01-29) : https://chief-zinnia-fe9.notion.site/2f7f31e11ebc8055af6cd1b393707ad7
+- Pourquoi je n'ai pas d'idées de projet ? (article réflexif, par Samuel Romeira, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc801a887df1dbea43cda3
+- Comment transformer une contrainte de marché en opportunité créative dans l’événementiel étudiant ? (article réflexif, par Yacine Bensaïd, validée, 2026-10-27) : https://chief-zinnia-fe9.notion.site/406f31e11ebc808eae83ece8fe91cfab
+- Comment vaincre la routine ? (article réflexif, par Patrick Dias, validée, 2025-10-28) : https://chief-zinnia-fe9.notion.site/29af31e11ebc80d19b5fc55e9e53632d
+
+### Innover en équipe
+
+Faire ressortir la créativité des autres, puis l'innovation organisationnelle et l'open innovation.
+
+- The Progress Principle, Teresa Amabile and Steven Kramer (lecture individuelle, par Thiévent, annoncée ou à venir, 2026-09-09) : https://chief-zinnia-fe9.notion.site/3d6f31e11ebc8049a248c681ac1c2dd2
+- Oups Innover ça ne s’invente pas!, Christina Taylor (lecture individuelle, par Julie Travelletti, validée, 2025-11-10) : https://chief-zinnia-fe9.notion.site/284f31e11ebc80888202c797970c3dc4
+- Innover, ça ne s'invente pas christina taylor (lecture individuelle, par Mirco Aso, en cours, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc803eac41c71efcea2f75
+- Accélérez, John Kotter (lecture individuelle, par Macgeorge, validée, 2025-12-05) : https://chief-zinnia-fe9.notion.site/2c0f31e11ebc801ba230f94d257d809c
+
+### Expérimenter vite
+
+Lean startup, types de MVP, prétotypes : prototyper et tester les idées, en itérant jusqu'à une solution qui tient.
+
+- The Lean Startup, Eric Ries (lecture individuelle, par Yacine Bensaïd, validée, 2025-12-09) : https://chief-zinnia-fe9.notion.site/2c4f31e11ebc808f9fc0fa24f0ee825c
+- Pretotype It: Make sure you are building The Right It before you build It right, Alberto Savoia (lecture individuelle, par Yohan Chiovetta, annoncée ou à venir, 2025-12-19) : https://chief-zinnia-fe9.notion.site/2cef31e11ebc80b4be24dd12f21790f4
+- Running Lean d'Ash Maurya (2014) (lecture individuelle, par Valentin Clausen, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc8005acb8e9bb1b714b12
+
+### Proposition de valeur
+
+Comprendre le besoin réel des clients et valider que l'offre y répond (customer validation, value proposition design).
+
+- Value Proposition Design - Osterwalder, Pigneur, Bernarda, Smith (lecture individuelle, par Noa Reynard, annoncée ou à venir, 2026-08-02) : https://chief-zinnia-fe9.notion.site/3b0f31e11ebc805d8786f3c086caa25f
+- SF Innovation 2 (session de formation, responsables : Noa Reynard, Loïc Matteo Favre, avec Antoine Perruchoud, suivie, 2025-12-09) : https://chief-zinnia-fe9.notion.site/292f31e11ebc8034bb3df91c10b64014
+- L’importance du dialogue avec les utilisateurs : restaurer la confiance par la communication (article réflexif, par Yohan Chiovetta, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc80f6b6ecd96033c24108
+
+### Design thinking
+
+Innover en partant des usages des gens et du sens donné au produit.
+
+- Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation — Tim Brown (lecture individuelle, par Yacine Bensaïd, validée, 2026-10-06) : https://chief-zinnia-fe9.notion.site/3f1f31e11ebc80439cc0f5f531cdff2f
+- Design-driven innovation - Roberto Verganti (lecture individuelle, par Yacine Bensaïd, validée, 2026-04-28) : https://chief-zinnia-fe9.notion.site/350f31e11ebc80c7ad56c0f21e1600b4
+- SF Innovation 1 (session de formation, responsables : Noa Reynard, Loïc Matteo Favre, avec Antoine Perruchoud, suivie, 2025-10-22) : https://chief-zinnia-fe9.notion.site/277f31e11ebc803e992eca18f346882c
+
+### Business model innovant
+
+Distinguer innovation produit et innovation de business model, puis bâtir des modèles viables et soutenables.
+
+- "De zéro à un", Peter Thiel (lecture individuelle, par Stefanie Santos, Sonia Derouiche, Noa Reynard, validée, 2025-10-03) : https://chief-zinnia-fe9.notion.site/281f31e11ebc80c0bd82f8bd6b18f305
+- Zero to One – Peter Thiel (lecture individuelle, par Abdulla Ahmadi, validée, 2026-03-16) : https://chief-zinnia-fe9.notion.site/325f31e11ebc807ebfb9ffbd38c6e071
+- BD Modèles économiques de demain, Christophe Sempels (lecture individuelle, par Stefanie Santos, validée, 2025-10-11) : https://chief-zinnia-fe9.notion.site/289f31e11ebc808bbe20d29270503e07
+- Free Game, Virgil Abloh (lecture individuelle, par Loïc Matteo Favre, validée, 2026-04-08) : https://chief-zinnia-fe9.notion.site/33cf31e11ebc80ffaa4ecdc9c3e91a9b
+- Comment innover sur un marché déjà saturé ? (article réflexif, par Patrick Dias, validée, 2025-11-28) : https://chief-zinnia-fe9.notion.site/2b9f31e11ebc80f7a472c6a62bb15e28
+
+### Premiers clients
+
+Créer de la valeur, trouver ses premiers clients et générer du chiffre d'affaires, par exemple avec un crowdfunding, en mesurant l'impact.
+
+- Traction: How Any Startup Can Achieve Explosive Customer Growth, Weinberg & Mares (lecture individuelle, par Yohan Chiovetta, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc80cfa8e6f5f5764cea59
+- Lancement Immunotec Suisse (conférence) (lecture individuelle, par Joël Vauché, validée, 2026-03-10) : https://chief-zinnia-fe9.notion.site/31ff31e11ebc8025b060ee18270d1fba
+
+### Créer un concept
+
+S'inspirer de bons concepts créatifs, puis transformer une idée en concept clair et attractif : nom, identité, expérience.
+
+- Comment transformer une idée créative en un concept réellement viable et attractif ? (article réflexif, par Yacine Bensaïd, validée, 2025-10-27) : https://chief-zinnia-fe9.notion.site/299f31e11ebc8005b90bea773067ba5b
+- Comment developper un concept et une statégie pour un évènement festif (article réflexif, par Macgeorge, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc803d9697e06139a1087e
+- Un nom peut-il vraiment faire réussir un projet ? (article réflexif, par Yohan Chiovetta, validée, 2025-12-19) : https://chief-zinnia-fe9.notion.site/2cef31e11ebc809492f1f4a80c5da47f
+
+## Compétence 10 : Communication interpersonnelle
+
+### Prendre la parole
+
+Pitcher en une minute, présenter sous pression et dans l'imprévu, devant des publics exigeants, jusqu'à avoir un impact mesurable sur un auditoire.
+
+- Comment améliorer ses présentations orales: gérer ses émotions et captiver son audience (article réflexif, par Julie Travelletti, validée, 2025-11-23) : https://chief-zinnia-fe9.notion.site/2a8f31e11ebc80baa34ff59335c8f631
+- Demain je parle en public, Thierry Destrez et Alain Duclos (lecture individuelle, par Noa Reynard, annoncée ou à venir, 2026-11-12) : https://chief-zinnia-fe9.notion.site/416f31e11ebc80ef8963c9de2d6210f9
+- What presenting ImmoPick to agencies, buyers and a jury taught me about adapting the message (article réflexif, par Patrick Dias, en cours, 2026-11-16) : https://chief-zinnia-fe9.notion.site/41af31e11ebc80099410c3acc720244d
+
+### Écrire
+
+Rédiger des documents adaptés au lecteur (mails, AR, rapports, portfolio) avec une forme irréprochable.
+
+- Le guide de la communication sans risque, Merav Griguer, Vincent Ducrey (lecture individuelle, par Patrick Dias, validée, 2026-03-04) : https://chief-zinnia-fe9.notion.site/319f31e11ebc80468396fb17d0df7c9f
+
+### Rhétorique et persuasion
+
+Les bases de la rhétorique et de l'influence pour formuler et défendre ses idées.
+
+- De Oratore, Cicéron (lecture individuelle, par Léon Besse, validée, 2026-01-14) : https://chief-zinnia-fe9.notion.site/2e8f31e11ebc806fb62ac2d737abe428
+- La rhétorique : comment formuler au mieux ce que l’on pense ? (article réflexif, par Noa Reynard, Arthur De Meuron, validée, 2026-02-21) : https://chief-zinnia-fe9.notion.site/30ef31e11ebc8099b754dd770dbcf9fa
+- How to win friends and influence people - Dale Carnegie (lecture individuelle, par Sonia Derouiche, validée, 2026-08-26) : https://chief-zinnia-fe9.notion.site/3c8f31e11ebc806b90a2dc6aa4d2962c
+- L'art de motiver Michaël Aguilar (lecture individuelle, par Mirco Aso, validée, 2026-05-12) : https://chief-zinnia-fe9.notion.site/35ef31e11ebc805fa3bbf40dacd0afa3
+- What presenting ImmoPick to agencies, buyers and a jury taught me about adapting the message (article réflexif, par Patrick Dias, en cours, 2026-11-16) : https://chief-zinnia-fe9.notion.site/41af31e11ebc80099410c3acc720244d
+
+### Modèles de communication
+
+Les grands modèles (CNV, désescalade des conflits, types de personnalité) et leur effet en pratique.
+
+- La Communication NonViolente au quotidien de Marshall B. Rosenberg (lecture individuelle, par Mirco Aso, validée, 2026-11-03) : https://chief-zinnia-fe9.notion.site/40df31e11ebc80a7b91ad11ad66f350f
+- La communication non violente au quotidien (lecture individuelle, par Valentin Clausen, validée, 2025-10-17) : https://chief-zinnia-fe9.notion.site/28ff31e11ebc80cab50bf99ed84ea02a
+- Les mots sont des fenêtres ou bien des murs - Marshall B.Rosenberg (lecture individuelle, par Sonia Derouiche, validée, 2025-10-21) : https://chief-zinnia-fe9.notion.site/293f31e11ebc8055b2bdf23211e5dd26
+- Glasl - Le modèle de la désescalade des conflits (lecture individuelle, par Loïc Matteo Favre, annoncée ou à venir, 2026-10-13) : https://chief-zinnia-fe9.notion.site/3f8f31e11ebc8084b691d22a3ebf3eb7
+- Comment comprendre, gérer et aider les différents types de personnalités au sein d’une équipe grâce au modèle DISC? (article réflexif, par Noa Reynard, validée, 2025-10-14) : https://chief-zinnia-fe9.notion.site/28cf31e11ebc806786d9c42ed075ba61
+- L’importance du dialogue avec les utilisateurs : restaurer la confiance par la communication (article réflexif, par Yohan Chiovetta, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc80f6b6ecd96033c24108
+
+### Communiquer en équipe
+
+Adapter sa communication à chacun, construire la confiance, collecter et valoriser les feedbacks.
+
+- Comment construire la confiance au sein d’une équipe nouvelle ? (article réflexif, par Mirco Aso, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc8009835de82de11b4c12
+- Maîtriser son ego pour devenir un coéquipier aligné et constructif (article réflexif, par Léon Besse, validée, 2025-10-14) : https://chief-zinnia-fe9.notion.site/28cf31e11ebc80858bd5f2b045eeaffa
+- La colère au service du Selfleadership (article réflexif, par Loïc Matteo Favre, validée, 2025-10-31) : https://chief-zinnia-fe9.notion.site/277f31e11ebc80d4a18cf60c5951c806
+- Comment réussir à prendre sa place au sein d’une équipe majoritairement masculine (article réflexif, par Noa Reynard, validée, 2025-10-27) : https://chief-zinnia-fe9.notion.site/299f31e11ebc80ac88a8cb702b0e71de
+- Apprendre à déléguer : entre confiance, leadership et efficacité collective (article réflexif, par Yohan Chiovetta, validée, 2025-10-07) : https://chief-zinnia-fe9.notion.site/285f31e11ebc80af9511e85361af1930
+- Comment trouver un équilibre entre responsabilisation individuelle, leadership et confiance en l’équipe (article réflexif, par Léon Besse, validée, 2026-03-05) : https://chief-zinnia-fe9.notion.site/31af31e11ebc8020baacd2846b97ea70
+- Le management des manuels face au management de rayon (article réflexif, par Loïc Matteo Favre, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc8011ae33d6ce6f02d5d1
+- L’entreprise parfaite existe-t-elle, ou faut-il continuer de swiper ? (article réflexif, par Sonia Derouiche, validée, 2026-10-23) : https://chief-zinnia-fe9.notion.site/402f31e11ebc800f8ddad1a23b030031
+- Un retour donné en public vs en privé change-t-il l’adhésion d’un inconnu ? (article réflexif, par Pierrick Bitz, validée, 2025-10-21) : https://chief-zinnia-fe9.notion.site/293f31e11ebc8090b71ae9523b23285b
+- When Cultures Collide, 3rd Edition: Leading Across Cultures, Richard D. Lewis (lecture individuelle, par Thiévent, Loïc Matteo Favre, Lionel Formaz, validée, 2025-11-24) : https://chief-zinnia-fe9.notion.site/2b5f31e11ebc806da9ffe7335bb9d2f0
+- La procrastination (article réflexif, par Valentin Clausen, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc807d9d7bc59e267c4118
+
+### Faciliter et animer
+
+Animer des workshops et des séances participatives, présenter des lectures, puis mentorer les autres à communiquer.
+
+- Facilitator’s Guide to Participatory Decision Making, Sam Kaners (lecture individuelle, par Noa Reynard, Arthur De Meuron, Joël Vauché, validée, 2026-03-12) : https://chief-zinnia-fe9.notion.site/321f31e11ebc8097b1fbdda2618b687f
+- Les obstacles à la participation collective et comment les surmonter ? (article réflexif, par Arthur De Meuron, Stefanie Santos, validée, 2025-10-23) : https://chief-zinnia-fe9.notion.site/295f31e11ebc80758dd4f0fb7f040d9a
+- Comment améliorer l’impact des Lectures Individuelles (article réflexif, par Léon Besse, validée, 2025-11-14) : https://chief-zinnia-fe9.notion.site/2abf31e11ebc8006a50af2057dac3f84
+- Fifth discipline, Peter Senge (lecture individuelle, par Thiévent, validée, 2026-09-09) : https://chief-zinnia-fe9.notion.site/306f31e11ebc80c089b5e6681892de05
+
+### Anglais
+
+Présenter, travailler, rédiger et animer en anglais, du niveau B1 au C2.
+
+- SF English and Marketing (session de formation, responsables : Mirco Aso, Macgeorge, avec Beverly Todeschini, Monica Zumstein, suivie, 2025-11-04) : https://chief-zinnia-fe9.notion.site/27cf31e11ebc8096a9bfef22227730f0
+- SF English et marketing (session de formation, responsables : Macgeorge, Mirco Aso, suivie, 2026-03-24) : https://chief-zinnia-fe9.notion.site/309f31e11ebc80168b88cd2a26176af9
+
+## Compétence 11 : Autogestion et selfleadership
+
+### Connaissance de soi
+
+Forces et faiblesses, zones de contrainte, d'influence et d'excellence, identité professionnelle, et ce que le coaching y apporte.
+
+- Ikigai, Francesc Miralles et Héctor García (lecture individuelle, par Julie Travelletti, validée, 2026-03-03) : https://chief-zinnia-fe9.notion.site/318f31e11ebc8030aa71eb03a5483131
+- La Roue De La Vie (lecture individuelle, par Mirco Aso, validée, 2026-03-21) : https://chief-zinnia-fe9.notion.site/32af31e11ebc807db47df70d851ee935
+- Les 7 habitudes de ceux qui réalisent tout ce qu'ils entreprennent, Stephen Covey (lecture individuelle, par Samuel Romeira, validée, 2025-09-23) : https://chief-zinnia-fe9.notion.site/277f31e11ebc80b6b1e9d778a163a861
+- Maîtriser son ego pour devenir un coéquipier aligné et constructif (article réflexif, par Léon Besse, validée, 2025-10-14) : https://chief-zinnia-fe9.notion.site/28cf31e11ebc80858bd5f2b045eeaffa
+- Psychologie sociale - Serge Moscovici (lecture individuelle, par Sonia Derouiche, Léon Besse, Yohan Chiovetta, validée, 2025-10-10) : https://chief-zinnia-fe9.notion.site/288f31e11ebc801ba34ec4b1aa9d1151
+- Big Potential : How Transforming the Pursuit of Success Raises Our Achievement, Happiness, and Well-Being, Shawn Achor (lecture individuelle, par Samuel Romeira, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc80bc9a96e32388e87e69
+- How to win friends and influence people - Dale Carnegie (lecture individuelle, par Sonia Derouiche, validée, 2026-08-26) : https://chief-zinnia-fe9.notion.site/3c8f31e11ebc806b90a2dc6aa4d2962c
+- SF Self-leadership et dynamique de groupe 1 et 2 (session de formation, responsables : Thiévent, Joël Vauché, avec Eric Michellod, suivie, 2025-11-05) : https://chief-zinnia-fe9.notion.site/288f31e11ebc80aaa292f3608ca9754a
+
+### Objectifs motivants
+
+Se fixer des objectifs à court puis à long terme qui donnent envie d'avancer, et garder sa motivation.
+
+- The Progress Principle, Teresa Amabile and Steven Kramer (lecture individuelle, par Thiévent, annoncée ou à venir, 2026-09-09) : https://chief-zinnia-fe9.notion.site/3d6f31e11ebc8049a248c681ac1c2dd2
+- Which Goals Really Helped Me Grow? (article réflexif, par Julie Travelletti, validée, 2026-09-04) : https://chief-zinnia-fe9.notion.site/3d1f31e11ebc8057a1d0eb6d925d14ed
+- En quoi des objectifs trop ambitieux peuvent-ils conduire à l’inaction, et comment en définir de plus réalistes ? (1) (article réflexif, par Arthur De Meuron, validée, 2026-02-01) : https://chief-zinnia-fe9.notion.site/376f31e11ebc803db30ec8bc7eb3ee8b
+- Comment faire la part des choses entre objectifs personnels et professionnels ? (article réflexif, par Pierrick Bitz, validée, 2025-12-01) : https://chief-zinnia-fe9.notion.site/2bcf31e11ebc80308df5f51b49978465
+- Comment garder sa motivation quand le projet stagne ? (article réflexif, par Yacine Bensaïd, validée, 2025-10-21) : https://chief-zinnia-fe9.notion.site/293f31e11ebc807a9ca8c7fe0fbd908c
+- Comment maintenir la motivation au sein d’un projet après une pause liée au portfolio et au voyage apprenant ? (article réflexif, par Valentin Clausen, validée, 2026-03-03) : https://chief-zinnia-fe9.notion.site/318f31e11ebc80f3b3fcc33aff8f5523
+- Un rien peut tout changer! (lecture individuelle, par Luciano Caronna, validée, 2025-10-09) : https://chief-zinnia-fe9.notion.site/277f31e11ebc8095bb0dd2f9fa69e705
+
+### Gestion du temps
+
+Les bases de la gestion du temps, puis choisir et maîtriser les outils qui organisent son travail.
+
+- The PARA Method: Simplify, Organise and Master Your Digital Life, Tiago Forte (lecture individuelle, par Yacine Bensaïd, validée, 2026-03-24) : https://chief-zinnia-fe9.notion.site/32df31e11ebc8006bf0cdd7a4b6c7b14
+- Comment améliorer ma planification ? (article réflexif, par Lionel Formaz, validée, 2026-03-05) : https://chief-zinnia-fe9.notion.site/31af31e11ebc80a09f13c44556e09e25
+- Comment me diriger moi-même quand personne ne me met de cadre ? (article réflexif, par Pierrick Bitz, validée, 2026-03-16) : https://chief-zinnia-fe9.notion.site/325f31e11ebc80679802f241f628cdef
+- The Effective Executive, Peter F. Drucker (lecture individuelle, par Patrick Dias, en cours, 2026-12-16) : https://chief-zinnia-fe9.notion.site/438f31e11ebc80039e1dd4172af22ccd
+
+### Priorisation
+
+Choisir quoi faire en premier et s'y tenir avec autodiscipline, même sous pression ou avec des interruptions.
+
+- Enssentialism, Greg McKeown (lecture individuelle, par Léon Besse, validée, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e8f31e11ebc80718853f9d131b88298
+- The One Thing (lecture individuelle, par Luciano Caronna, validée, 2025-12-18) : https://chief-zinnia-fe9.notion.site/2cdf31e11ebc806fbb6ce1c076903a00
+- Deep Work, Cal Newport (lecture individuelle, par Samuel Romeira, validée, 2025-10-26) : https://chief-zinnia-fe9.notion.site/298f31e11ebc803ba56bd4400a15ea41
+- Comment canaliser sa concentration ? (article réflexif, par Joël Vauché, validée, 2025-10-26) : https://chief-zinnia-fe9.notion.site/298f31e11ebc803989a4f0f08b229675
+- La procrastination (article réflexif, par Valentin Clausen, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc807d9d7bc59e267c4118
+- Comment rester constant et autodiscipliné quand la fatigue mentale, physique et émotionnelle nous submerge (article réflexif, par Arthur De Meuron, validée, 2025-10-09) : https://chief-zinnia-fe9.notion.site/287f31e11ebc8024865cc4ae529ba75d
+- Comment maintenir la qualité et la continuité d'une tâche complexe lorsque les interruptions font partie du travail ? (article réflexif, par Joël Vauché, validée, 2026-09-15) : https://chief-zinnia-fe9.notion.site/3dcf31e11ebc80ea9917f56d25e4eb08
+- Comment vaincre la routine ? (article réflexif, par Patrick Dias, validée, 2025-10-28) : https://chief-zinnia-fe9.notion.site/29af31e11ebc80d19b5fc55e9e53632d
+- The Effective Executive, Peter F. Drucker (lecture individuelle, par Patrick Dias, en cours, 2026-12-16) : https://chief-zinnia-fe9.notion.site/438f31e11ebc80039e1dd4172af22ccd
+
+### Stress et émotions
+
+Comprendre ses besoins face à la pression, identifier ses émotions, puis gérer son stress dans des situations variées.
+
+- Emotional Intelligence, Daniel Goleman (lecture individuelle, par Macgeorge, validée, 2026-03-16) : https://chief-zinnia-fe9.notion.site/325f31e11ebc8025a00ced637ae078da
+- Quand le stress devient permanent : comment reprendre le contrôle de mon quotidien ? (article réflexif, par Valentin Clausen, validée, 2026-09-23) : https://chief-zinnia-fe9.notion.site/3e4f31e11ebc80ec84cfe42e1b52dc23
+- La colère au service du Selfleadership (article réflexif, par Loïc Matteo Favre, validée, 2025-10-31) : https://chief-zinnia-fe9.notion.site/277f31e11ebc80d4a18cf60c5951c806
+- Pourquoi nous dormons de Matthew Walker (lecture individuelle, par Valentin Clausen, validée, 2026-02-15) : https://chief-zinnia-fe9.notion.site/308f31e11ebc80e4983be7aed9ae8305
+
+### Sortir du confort
+
+Repérer sa zone d'habitude et ses barrières, puis avoir le courage d'en sortir.
+
+- Comment identifier puis sortir de sa zone de confort (article réflexif, par Noa Reynard, validée, 2026-02-22) : https://chief-zinnia-fe9.notion.site/30ff31e11ebc80378830e1691d879781
+- Trouver ma place : comment j’apprends à dépasser la peur d’être jugée ? L’influence de la peur du regard des autres sur l’intégration et les moyens d’y remédier. (article réflexif, par Stefanie Santos, validée, 2025-12-02) : https://chief-zinnia-fe9.notion.site/2bdf31e11ebc8084b1c1caaab64cb647
+
+### Tenir dans la difficulté
+
+Persévérance et résilience, choix managériaux difficiles et leur impact émotionnel sur soi et l'équipe.
+
+- Comment trouver un équilibre entre mon implication et la nécessité de faire grandire l’équipe (article réflexif, par Julie Travelletti, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc8019ab1fd3bc846cc259
+- Comment motiver une équipe grâce au leadership (article réflexif, par Joël Vauché, validée, 2026-03-10) : https://chief-zinnia-fe9.notion.site/31ff31e11ebc800cbf8ceff83877642b
+- Réussir vite ou réussir juste ? (article réflexif, par Léon Besse, annoncée ou à venir, 2026-09-18) : https://chief-zinnia-fe9.notion.site/3dff31e11ebc80a39cb9f6243fb5c970
+
+### Apprendre de ses erreurs
+
+Documenter sa progression, porter un regard critique sur ses choix, assumer leur impact et capitaliser sur ses succès et ses échecs.
+
+- Mindset, Carol Dweck (lecture individuelle, par Joël Vauché, validée, 2026-09-15) : https://chief-zinnia-fe9.notion.site/3dcf31e11ebc80549a21cf68780a3aa0
+- Comment accepter l’échec (article réflexif, par Pierrick Bitz, validée, 2026-03-10) : https://chief-zinnia-fe9.notion.site/31ff31e11ebc805ab68edd5c52c7329e
+- Comment apprendre de ces échecs (article réflexif, par Macgeorge, validée, 2025-10-23) : https://chief-zinnia-fe9.notion.site/295f31e11ebc8065846fe29ec9465ece
+- Comment mettre en place concrètement les apprentissages clés ? (article réflexif, par Mirco Aso, validée, 2026-03-08) : https://chief-zinnia-fe9.notion.site/31df31e11ebc80cdbe93cc21d9bf1020
+- Comment le perfectionnisme peut-il aider ou freiner la cohésion et la collaboration dans une équipe ? (article réflexif, par Sonia Derouiche, validée, 2025-09-30) : https://chief-zinnia-fe9.notion.site/27ef31e11ebc80b5bd18c1eab666fbde
+
+## Compétence 12 : Leadership d’équipe
+
+### Fonctionnement d'équipe
+
+Les bases du fonctionnement d'une équipe (étapes de développement, dynamique de groupe, diversité, décisions communes) appliquées au travail en équipe.
+
+- Development Sequences in Small Group - Bruce Tuckman (lecture individuelle, par Loïc Matteo Favre, Luciano Caronna, Lionel Formaz, validée, 2026-02-23) : https://chief-zinnia-fe9.notion.site/310f31e11ebc80508398ea410ba44273
+- Teaming: How Organizations Learn, Innovate, and Compete in the Knowledge Economy - Amy C. Edmondson (lecture individuelle, par Yacine Bensaïd, validée, 2026-09-27) : https://chief-zinnia-fe9.notion.site/3e9f31e11ebc80bc8818f0ceb8667ca9
+- The Five Dysfunctions of a Team, Patrick Lencioni (lecture individuelle, par Julie Travelletti, validée, 2026-10-13) : https://chief-zinnia-fe9.notion.site/3d1f31e11ebc80c1bb04c0fe014875cf
+- Psychologie sociale - Serge Moscovici (lecture individuelle, par Sonia Derouiche, Léon Besse, Yohan Chiovetta, validée, 2025-10-10) : https://chief-zinnia-fe9.notion.site/288f31e11ebc801ba34ec4b1aa9d1151
+- Systémique et entreprise (lecture individuelle, par Luciano Caronna, validée, 2025-10-18) : https://chief-zinnia-fe9.notion.site/290f31e11ebc8081a5b5e96284f833c7
+- Fifth discipline, Peter Senge (lecture individuelle, par Thiévent, validée, 2026-09-09) : https://chief-zinnia-fe9.notion.site/306f31e11ebc80c089b5e6681892de05
+- SF Self-leadership et dynamique de groupe 1 et 2 (session de formation, responsables : Thiévent, Joël Vauché, avec Eric Michellod, suivie, 2025-11-05) : https://chief-zinnia-fe9.notion.site/288f31e11ebc80aaa292f3608ca9754a
+- Trouver des décisions communes dans une grande équipe : quelles stratégies adopter ? (article réflexif, par Julie Travelletti, Sonia Derouiche, validée, 2026-03-09) : https://chief-zinnia-fe9.notion.site/31ef31e11ebc8058990cdfec1f1f3f30
+- Comment gérer les différentes demandes du groupe lors de l’organisation d’un voyage à 20 personnes ? (article réflexif, par Lionel Formaz, validée, 2025-10-20) : https://chief-zinnia-fe9.notion.site/292f31e11ebc8000a737fe5b9c5af9e6
+- Comment le perfectionnisme peut-il aider ou freiner la cohésion et la collaboration dans une équipe ? (article réflexif, par Sonia Derouiche, validée, 2025-09-30) : https://chief-zinnia-fe9.notion.site/27ef31e11ebc80b5bd18c1eab666fbde
+- Comment rendre les réunions d’équipe plus efficaces et orientées vers l’action (article réflexif, par Samuel Romeira, validée, 2025-10-13) : https://chief-zinnia-fe9.notion.site/28bf31e11ebc80808fe2dbd10d545caf
+- Comment organiser une co-direction pour que le projet avance ? (article réflexif, par Samuel Romeira, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc80a89396fb0ee00bd3fa
+- Comment faire avancer rapidement un projet? (article réflexif, par Luciano Caronna, validée, 2025-11-05) : https://chief-zinnia-fe9.notion.site/2a2f31e11ebc80c5a213c8f1b4604663
+- Comment lancer un projet? (article réflexif, par Samuel Romeira, validée, 2026-03-07) : https://chief-zinnia-fe9.notion.site/31cf31e11ebc80cb8e8fddc20afbb8bd
+- Team of Teams (McChrystal) (lecture individuelle, par Yacine Bensaïd, Mirco Aso, Loïc Matteo Favre, validée, 2026-10-18) : https://chief-zinnia-fe9.notion.site/3fdf31e11ebc802696c3e32820b18ed2
+- SF Coaching 2 (session de formation, responsables : Léon Besse, Abdulla Ahmadi, suivie, 2026-05-18) : https://chief-zinnia-fe9.notion.site/317f31e11ebc80f487cbc5bc423631b4
+
+### Vision et valeurs
+
+Construire une vision partagée, des valeurs et des règles communes qui encadrent l'action de l'équipe.
+
+- The Culture Code (Daniel Coyle) (lecture individuelle, par Arthur De Meuron, validée, 2026-10-09) : https://chief-zinnia-fe9.notion.site/3f4f31e11ebc80a78aeafb5d2769f4f7
+- Good to great, Jim Collins (lecture individuelle, par Macgeorge, validée, 2026-05-12) : https://chief-zinnia-fe9.notion.site/35ef31e11ebc803d8603e3737e46e7ce
+- L’entreprise parfaite existe-t-elle, ou faut-il continuer de swiper ? (article réflexif, par Sonia Derouiche, validée, 2026-10-23) : https://chief-zinnia-fe9.notion.site/402f31e11ebc800f8ddad1a23b030031
+
+### Rôles et profils
+
+Répartir les rôles et tenir compte des profils de chacun (Belbin, Leonardo, types de personnalité).
+
+- La danse des rôles au sein des équipes de travail, Sibylle Heunert Doulfakar (lecture individuelle, par Julie Travelletti, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/277f31e11ebc8069abc4fec8061698c4
+- Les 7 types de personnalités en entreprise (lecture individuelle, par Valentin Clausen, validée, 2025-11-02) : https://chief-zinnia-fe9.notion.site/29ff31e11ebc8074bb45d685cd24eb88
+- Comment comprendre, gérer et aider les différents types de personnalités au sein d’une équipe grâce au modèle DISC? (article réflexif, par Noa Reynard, validée, 2025-10-14) : https://chief-zinnia-fe9.notion.site/28cf31e11ebc806786d9c42ed075ba61
+- Comment gêrer une équipe et attribuer des rôles (article réflexif, par Macgeorge, validée, 2026-03-09) : https://chief-zinnia-fe9.notion.site/31ef31e11ebc8012b6d9e4d8b23b3040
+
+### Motiver l'équipe
+
+Formuler des objectifs et entretenir la motivation de l'équipe, surtout quand elle baisse.
+
+- L'art de motiver Michaël Aguilar (lecture individuelle, par Mirco Aso, validée, 2026-05-12) : https://chief-zinnia-fe9.notion.site/35ef31e11ebc805fa3bbf40dacd0afa3
+- Big Potential : How Transforming the Pursuit of Success Raises Our Achievement, Happiness, and Well-Being, Shawn Achor (lecture individuelle, par Samuel Romeira, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc80bc9a96e32388e87e69
+- Comment maintenir la motivation au sein d’un projet après une pause liée au portfolio et au voyage apprenant ? (article réflexif, par Valentin Clausen, validée, 2026-03-03) : https://chief-zinnia-fe9.notion.site/318f31e11ebc80f3b3fcc33aff8f5523
+- Comment motiver une équipe grâce au leadership (article réflexif, par Joël Vauché, validée, 2026-03-10) : https://chief-zinnia-fe9.notion.site/31ff31e11ebc800cbf8ceff83877642b
+
+### Gérer les conflits
+
+Gérer les tensions et les conflits, et tenir l'équipe dans les phases de crise ou de changement.
+
+- Crucial Conversations – Joseph Grenny (lecture individuelle, par Noa Reynard, validée, 2026-01-21) : https://chief-zinnia-fe9.notion.site/2eff31e11ebc80529c9af28d487c4f1f
+- Quel est le rôle du chef de projet dans la gestion d'un conflit interpersonnel entre deux membres d'une équipe ? (article réflexif, par Lionel Formaz, validée, 2026-09-15) : https://chief-zinnia-fe9.notion.site/3dcf31e11ebc801d9d1ee515d2008b08
+- La gestion des conflits entre théorie et terrain (article réflexif, par Loïc Matteo Favre, annoncée ou à venir, 2026-11-10) : https://chief-zinnia-fe9.notion.site/414f31e11ebc809bae55eaf7628739a3
+
+### Culture de dialogue
+
+Établir et faire vivre une culture de dialogue et de feedback, et s'en servir pour améliorer son leadership.
+
+- The art of thinking together, Isaacs (lecture individuelle, par Samuel Romeira, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc804b828fc95c9958bebb
+- Les mots sont des fenêtres ou bien des murs - Marshall B.Rosenberg (lecture individuelle, par Sonia Derouiche, validée, 2025-10-21) : https://chief-zinnia-fe9.notion.site/293f31e11ebc8055b2bdf23211e5dd26
+
+### Styles de leadership
+
+Les modèles de leadership, prendre sa place de leader, déléguer, concilier bienveillance et exigence sur le long terme.
+
+- Dare to Lead, Brené Brown (lecture individuelle, par Léon Besse, validée, 2026-01-14) : https://chief-zinnia-fe9.notion.site/2e8f31e11ebc801ab6f0d60aa26ff7c5
+- Leaderspritz, Schmid Mast, Palese & Tur (lecture individuelle, par Sonia Derouiche, Samuel Romeira, Macgeorge, validée, 2026-10-18) : https://chief-zinnia-fe9.notion.site/3fdf31e11ebc8023b7ade6813eb6e9c2
+- SF Leadership 1 (session de formation, responsables : Joël Vauché, Thiévent, avec Eric Michellod, suivie, 2026-04-15) : https://chief-zinnia-fe9.notion.site/309f31e11ebc809fb933dc551d5e0913
+- SF Leadership 2 (session de formation, responsables : Joël Vauché, Thiévent, avec Eric Michellod, suivie, 2026-05-06) : https://chief-zinnia-fe9.notion.site/358f31e11ebc800f8b51e6b855e921ab
+- Apprendre à déléguer : entre confiance, leadership et efficacité collective (article réflexif, par Yohan Chiovetta, validée, 2025-10-07) : https://chief-zinnia-fe9.notion.site/285f31e11ebc80af9511e85361af1930
+- Comment trouver un équilibre entre mon implication et la nécessité de faire grandire l’équipe (article réflexif, par Julie Travelletti, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc8019ab1fd3bc846cc259
+- Comment trouver un équilibre entre responsabilisation individuelle, leadership et confiance en l’équipe (article réflexif, par Léon Besse, validée, 2026-03-05) : https://chief-zinnia-fe9.notion.site/31af31e11ebc8020baacd2846b97ea70
+- From Project Manager to Leader: Learning to Support Your Team Without Mothering Them (article réflexif, par Sonia Derouiche, validée, 2026-09-16) : https://chief-zinnia-fe9.notion.site/3ddf31e11ebc80ba9781e7d6c7038610
+- J'ai osé me lancer, mais suis-je à la hauteur ? Construire sa légitimité en tant que leader (article réflexif, par Noa Reynard, en cours, 2026-10-22) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc80b7bf51c78ff48b31be
+- Leadership naturel ou leadership négocié ? (article réflexif, par Yohan Chiovetta, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc80b789ebc74d00c3945a
+- Le management des manuels face au management de rayon (article réflexif, par Loïc Matteo Favre, validée, 2026-10-25) : https://chief-zinnia-fe9.notion.site/404f31e11ebc8011ae33d6ce6f02d5d1
+- Team of Teams (McChrystal) (lecture individuelle, par Yacine Bensaïd, Mirco Aso, Loïc Matteo Favre, validée, 2026-10-18) : https://chief-zinnia-fe9.notion.site/3fdf31e11ebc802696c3e32820b18ed2
+- Multipliers, Liz Wiseman (lecture individuelle, par Léon Besse, validée, 2026-12-06) : https://chief-zinnia-fe9.notion.site/42ef31e11ebc80d68157ff8d53175264
+
+### Coaching
+
+Les bases du coaching (écoute, accompagnement), accompagner les compétences de chacun, coacher des individus et des équipes jusqu'à une attestation.
+
+- Coacher et être coaché en entreprise (lecture individuelle, par Pierrick Bitz, validée, 2026-02-21) : https://chief-zinnia-fe9.notion.site/30ef31e11ebc800b836adfa7527c69b3
+- Coaching d'équipe : fondements, pratiques et supervision Giffard, Michel, Moral, Michel (lecture individuelle, par Julie Travelletti, validée, 2026-01-22) : https://chief-zinnia-fe9.notion.site/2f0f31e11ebc80ff8c7ed4d739afecbb
+- SF Coaching 1 (session de formation, responsables : Léon Besse, Abdulla Ahmadi, suivie, 2026-04-13) : https://chief-zinnia-fe9.notion.site/309f31e11ebc809c9babeb239b76f3c8
+- Comment coacher une équipe qui perd en motivation ? (article réflexif, par Mirco Aso, validée, 2026-03-08) : https://chief-zinnia-fe9.notion.site/31df31e11ebc808f8070e8469bd87542
+- Multipliers, Liz Wiseman (lecture individuelle, par Léon Besse, validée, 2026-12-06) : https://chief-zinnia-fe9.notion.site/42ef31e11ebc80d68157ff8d53175264
+- SF Coaching 2 (session de formation, responsables : Léon Besse, Abdulla Ahmadi, suivie, 2026-05-18) : https://chief-zinnia-fe9.notion.site/317f31e11ebc80f487cbc5bc423631b4
+
+## Compétence 13 : Création de réseaux et diversité culturelle
+
+### Construire son réseau
+
+Comprendre à quoi sert un réseau, repérer le sien et réseauter, d'abord dans son entourage proche.
+
+- Never Eat Alone, Keith Ferrazzi (lecture individuelle, par Samuel Romeira, validée, 2025-10-03) : https://chief-zinnia-fe9.notion.site/277f31e11ebc80de905af88636749ede
+- How to win friends and influence people - Dale Carnegie (lecture individuelle, par Sonia Derouiche, validée, 2026-08-26) : https://chief-zinnia-fe9.notion.site/3c8f31e11ebc806b90a2dc6aa4d2962c
+- Trouver ma place : comment j’apprends à dépasser la peur d’être jugée ? L’influence de la peur du regard des autres sur l’intégration et les moyens d’y remédier. (article réflexif, par Stefanie Santos, validée, 2025-12-02) : https://chief-zinnia-fe9.notion.site/2bdf31e11ebc8084b1c1caaab64cb647
+
+### Activer son réseau
+
+Utiliser ses réseaux pour promouvoir ses projets, nouer des relations d'affaires et des partenariats.
+
+- Je réussis grâce à mon réseau, Alain Bosetti, Mark Lahore (lecture individuelle, par Yohan Chiovetta, validée, 2025-12-19) : https://chief-zinnia-fe9.notion.site/2cef31e11ebc8003b0cdd16bb22707d9
+- Forum de la création d’entreprises du canton du Valais 2025 (conférence) (lecture individuelle, par Joël Vauché, Julie Travelletti, Lionel Formaz, validée, 2025-09-23) : https://chief-zinnia-fe9.notion.site/277f31e11ebc802d8db8c64316b00b9a
+- Comment lever ce blocage invisible qui limite mon passage à l’action dans mes activités entrepreneuriales, marketing, commerciales et relationnelles ? (article réflexif, par Stefanie Santos, en cours, 2026-01-28) : https://chief-zinnia-fe9.notion.site/2f6f31e11ebc8064bf9dedb3563c5759
+
+### Stratégie de réseautage
+
+Exploiter l'information de son réseau, bâtir sa réputation et une stratégie de réseautage dont on mesure l'impact.
+
+- The Business of Belonging, David Spinks (lecture individuelle, par Samuel Romeira, en cours, 2026-04-06) : https://chief-zinnia-fe9.notion.site/33af31e11ebc808ebc9dff08cb53350c
+- Comment se crée une réputation de professionnel lorsqu’on lance un projet ? (article réflexif, par Patrick Dias, validée, 2026-03-24) : https://chief-zinnia-fe9.notion.site/32df31e11ebc8098a93bf0e27a7d8447
+
+### Réseau international
+
+S'intéresser aux autres Team Academy, prendre des premiers contacts à l'international et les activer.
+
+Aucune ressource pour l'instant.
+
+### Comprendre les cultures
+
+Saisir les enjeux d'une collaboration avec d'autres milieux culturels, linguistiques ou sociaux, et repérer les différences culturelles.
+
+- Riding the Waves of Culture (Fons Trompenaars et Charles Hampden-Turner) (lecture individuelle, par Arthur De Meuron, validée, 2026-10-09) : https://chief-zinnia-fe9.notion.site/3f4f31e11ebc80d9a869c2d44527a388
+- La misère du monde -Pierre Bourdieu (lecture individuelle, par Sonia Derouiche, validée, 2025-10-05) : https://chief-zinnia-fe9.notion.site/283f31e11ebc809ba509e1b9717726fb
+- Comment intégrer et répondre aux besoins de clients issus d’une autre communauté? (article réflexif, par Sonia Derouiche, validée, 2026-01-05) : https://chief-zinnia-fe9.notion.site/2dff31e11ebc8050924cd1870e162bd5
+
+### Équipes multiculturelles
+
+Travailler dans une équipe multiculturelle, en connaître les bases théoriques, puis gérer la diversité culturelle d'un projet international.
+
+- The Culture Map, Erin Meyer (lecture individuelle, par Julie Travelletti, Luciano Caronna, Joël Vauché, validée, 2026-09-04) : https://chief-zinnia-fe9.notion.site/3d1f31e11ebc80279140d1ef07dc631f
+- When Cultures Collide, 3rd Edition: Leading Across Cultures, Richard D. Lewis (lecture individuelle, par Thiévent, Loïc Matteo Favre, Lionel Formaz, validée, 2025-11-24) : https://chief-zinnia-fe9.notion.site/2b5f31e11ebc806da9ffe7335bb9d2f0
+
+## Compétence 14 : Agir entrepreneurial
+
+### Contribuer à sa Team Company
+
+Participer activement à la vie de la Team Company par le dialogue et la collaboration, et contribuer à son développement.
+
+- Comment construire la confiance au sein d’une équipe nouvelle ? (article réflexif, par Mirco Aso, validée, 2025-10-16) : https://chief-zinnia-fe9.notion.site/28ef31e11ebc8009835de82de11b4c12
+- Trouver des décisions communes dans une grande équipe : quelles stratégies adopter ? (article réflexif, par Julie Travelletti, Sonia Derouiche, validée, 2026-03-09) : https://chief-zinnia-fe9.notion.site/31ef31e11ebc8058990cdfec1f1f3f30
+
+### Passer à l'action
+
+Curiosité et initiative, oser se lancer, sortir de sa zone de confort et prendre des risques, jusqu'aux projets audacieux.
+
+- Le risque, clé de voûte du succès? (lecture individuelle, par Pierrick Bitz, validée, 2026-03-16) : https://chief-zinnia-fe9.notion.site/325f31e11ebc801d9e39cbdcff9f32fd
+- Comment lever ce blocage invisible qui limite mon passage à l’action dans mes activités entrepreneuriales, marketing, commerciales et relationnelles ? (article réflexif, par Stefanie Santos, en cours, 2026-01-28) : https://chief-zinnia-fe9.notion.site/2f6f31e11ebc8064bf9dedb3563c5759
+- Confessions d’un entrepreneur…pas comme les autres (lecture individuelle, par Loïc Matteo Favre, validée, 2025-12-01) : https://chief-zinnia-fe9.notion.site/27df31e11ebc80aa88f7e2df1f4a9fbb
+- 10 Leçons iconoclastes pour réussir, Richard Branson (lecture individuelle, par Mirco Aso, validée, 2025-12-05) : https://chief-zinnia-fe9.notion.site/2c0f31e11ebc807e9c8fffd6a93de37f
+
+### Tester ses idées
+
+Repérer des opportunités de projet et les vérifier vite sur le terrain avec la bonne approche.
+
+- Testing Business Ideas, Osterwalder (lecture individuelle, par Samuel Romeira, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc80dda56ecbdc605d9616
+- Le manuel du créateur de start-up, Steve Blank & Bob Dorf (2013) (lecture individuelle, par Valentin Clausen, validée, 2026-09-14) : https://chief-zinnia-fe9.notion.site/3dbf31e11ebc8045a3bcfc886e089c27
+- Pourquoi je n'ai pas d'idées de projet ? (article réflexif, par Samuel Romeira, validée, 2026-09-20) : https://chief-zinnia-fe9.notion.site/3e1f31e11ebc801a887df1dbea43cda3
+
+### Méthodes entrepreneuriales
+
+Les modèles pour entreprendre (effectuation, disciplined entrepreneurship, lean startup), testés dans la pratique.
+
+- Effectuation : Les principes de l'entrepreneuriat pour tous - Philippe Silberzahn (lecture individuelle, par Noa Reynard, validée, 2026-07-30) : https://chief-zinnia-fe9.notion.site/3adf31e11ebc80fca849fc2ffe982020
+- Disciplined Entrepreneurship, Bill Aulet (lecture individuelle, par Léon Besse, validée, 2026-04-20) : https://chief-zinnia-fe9.notion.site/348f31e11ebc80b586ddd5dfab352046
+- Sept ans de réflexion sur l'entrepreneuriat et l'innovation / Collector Volume 1 (lecture individuelle, par Pierrick Bitz, validée, 2026-02-23) : https://chief-zinnia-fe9.notion.site/310f31e11ebc8062b6bff00b8b495d58
+- Planifier ou saisir les opportunités : quelle méthode pour faire grandir PimpMyTable ? (article réflexif, par Lionel Formaz, validée, 2026-09-29) : https://chief-zinnia-fe9.notion.site/3eaf31e11ebc80c29f82db7806f915ac
+- How can tools and theories from the entrepreneurial world be applied to the context of the Swiss Army? (article réflexif, par Loïc Matteo Favre, validée, 2026-02-03) : https://chief-zinnia-fe9.notion.site/2fcf31e11ebc8004a304cb60b7a16a36
+- Analyser Pablo Escobar à travers la stratégie et l’action entrepreneuriale (article réflexif, par Abdulla Ahmadi, validée, 2025-09-24) : https://chief-zinnia-fe9.notion.site/278f31e11ebc809d965afbe4bcb8c1d8
+
+### Lancer un projet
+
+Mobiliser et combiner les ressources (équipe, fournisseurs, argent), créer de la valeur, générer un chiffre d'affaires et pérenniser le projet.
+
+- Rework (Jason Fried & David Heinemeier Hansson) (lecture individuelle, par Arthur De Meuron, validée, 2026-10-09) : https://chief-zinnia-fe9.notion.site/3f4f31e11ebc80b28c3fc9489192a4eb
+- Comment choisir son fournisseur ? (article réflexif, par Lionel Formaz, validée, 2025-10-20) : https://chief-zinnia-fe9.notion.site/292f31e11ebc8071ac58d5bba70f3315
+- How to find an external professional worker without having founds to pay a salary at the starts of a project? (article réflexif, par Luciano Caronna, validée, 2026-03-03) : https://chief-zinnia-fe9.notion.site/318f31e11ebc800d98c5cd034365e5f9
+- Comment gérer les premiers revenus des projets pour éviter les pertes ? (article réflexif, par Mirco Aso, validée, 2025-12-02) : https://chief-zinnia-fe9.notion.site/2bdf31e11ebc8035b103f894eb5d1d78
+- Forum de la création d’entreprises du canton du Valais 2025 (conférence) (lecture individuelle, par Joël Vauché, Julie Travelletti, Lionel Formaz, validée, 2025-09-23) : https://chief-zinnia-fe9.notion.site/277f31e11ebc802d8db8c64316b00b9a
+
+### Business plan
+
+Écrire et défendre un business plan complet devant des investisseurs ou des partenaires, avec les moyens humains, techniques, financiers et juridiques, et trouver l'argent pour le réaliser.
+
+- The Invincible Company, Alexander Osterwalder et Yves Pigneur (lecture individuelle, par Yacine Bensaïd, Sonia Derouiche, Pierrick Bitz, validée, 2026-04-21) : https://chief-zinnia-fe9.notion.site/349f31e11ebc80a8940aebd018a9a896
+- Lever des fonds : comprendre et maîtriser toutes les étapes (lecture individuelle, par Valentin Clausen, validée, 2025-10-12) : https://chief-zinnia-fe9.notion.site/28af31e11ebc80cd8418cdb1d3baae33
+- De quelle manière financer son projet ? (article réflexif, par Abdulla Ahmadi, validée, 2025-10-28) : https://chief-zinnia-fe9.notion.site/29af31e11ebc80879890d0753a012fc1
+
+### Entreprendre responsable
+
+Connaître les contextes où avoir un impact positif, transformer un problème en projet soutenable et viser un impact durable.
+
+- BD Modèles économiques de demain, Christophe Sempels (lecture individuelle, par Stefanie Santos, validée, 2025-10-11) : https://chief-zinnia-fe9.notion.site/289f31e11ebc808bbe20d29270503e07
+- The Zero Marginal Cost Society – Jeremy Rifkin (lecture individuelle, par Arthur De Meuron, validée, 2025-12-17) : https://chief-zinnia-fe9.notion.site/2ccf31e11ebc806a9b8ac9618216b795
+- La misère du monde -Pierre Bourdieu (lecture individuelle, par Sonia Derouiche, validée, 2025-10-05) : https://chief-zinnia-fe9.notion.site/283f31e11ebc809ba509e1b9717726fb
+- When Profit Conflicts with Sustainability: How Should I Decide as an Entrepreneur? (article réflexif, par Samuel Romeira, validée, 2026-02-14) : https://chief-zinnia-fe9.notion.site/307f31e11ebc804faf74c4c4527fd08d
+- Réussir vite ou réussir juste ? (article réflexif, par Léon Besse, annoncée ou à venir, 2026-09-18) : https://chief-zinnia-fe9.notion.site/3dff31e11ebc80a39cb9f6243fb5c970

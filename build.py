@@ -14,6 +14,8 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
+import texte_ia
+
 ICI = Path(__file__).resolve().parent
 EXPORT = ICI.parents[2] / "bta" / "team-academy" / "notion-sedniner"
 # Si la lecture directe des 4 bases a été faite (notion_direct.py), on part de là : c'est plus récent
@@ -219,13 +221,15 @@ def construire():
     fichier_lus = ICI / "liens-lus.json"
     if fichier_lus.exists():
         lus = json.loads(fichier_lus.read_text(encoding="utf-8"))
-        connus = {r["id"] for r in ressources}
+        # Clé stable : identifiant de la page Notion (ou titre sans fiche), car les numéros LI0, AR1... se décalent
+        # dès qu'une fiche est ajoutée dans Notion (corrigé le 2026-12-27)
+        connus = {(re.findall(r"[0-9a-f]{32}", r["notion"]) or [r["titre"]])[0]: r["id"] for r in ressources}
         for cid, par_niv in criteres.items():
             for niv, liste in par_niv.items():
                 l2 = lus.get(cid, {}).get(niv)
                 if l2 and len(l2) == len(liste):
                     for cr, ids in zip(liste, l2):
-                        cr["res"] = [i for i in ids if i in connus]
+                        cr["res"] = [connus[i] for i in ids if i in connus]
                         cr["lu"] = True
     for r in ressources:
         # Le texte de la fiche, pour la recherche du site (« Gantt » trouvé même s'il n'est pas dans le titre, avec l'extrait)
@@ -446,6 +450,7 @@ def main():
                           '(window,document,"clarity","script","' + id_clarity + '");</script>')
     page = page.replace("<!--CLARITY-->", script_clarity)
     (ICI / "index.html").write_text(page, encoding="utf-8")
+    texte_ia.ecrire(donnees, ICI)
     par_type = {}
     for r in donnees["ressources"]:
         par_type[r["type"]] = par_type.get(r["type"], 0) + 1

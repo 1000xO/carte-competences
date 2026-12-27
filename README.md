@@ -54,6 +54,10 @@ Sur Vercel : dans ce dossier, lancer `npx vercel deploy --prod --yes` (compte Ve
 
 `synonymes.json` : les mots équivalents pour la recherche (« négociation » trouve aussi « negotiation »). La recherche de l'onglet Ressources regarde le titre, les auteurs, puis le contenu des fiches.
 
+## Version texte pour les IA
+
+`texte_ia.py` écrit le dossier `ia/` à chaque `python build.py` : https://1000xo.github.io/carte-competences/ia/ (une page par compétence, et tout en un seul fichier dans `ia/carte-competences.txt`). C'est l'adresse à donner à ChatGPT, Claude ou une autre IA. Ne jamais modifier `ia/` à la main. Sans les rapports ni les niveaux personnels.
+
 ## Mesure d'audience (Microsoft Clarity)
 
 Clarity est un outil gratuit de Microsoft qui montre comment les visiteurs utilisent le site : cartes de chaleur (où l'on clique), enregistrements anonymes des visites, pages les plus vues. L'emplacement est prêt dans `template.html` (`<!--CLARITY-->`), mais il reste vide tant que le fichier `clarity.txt` n'existe pas. Pour l'activer : créer un projet sur clarity.microsoft.com, copier son identifiant (une dizaine de lettres et chiffres, visible dans Paramètres > Installation) dans `clarity.txt`, puis `python build.py` et publier. Cet identifiant n'est pas secret (il apparaît dans la page), il peut donc aller dans le dépôt, ce qui garde Clarity actif après la mise à jour automatique du lundi.

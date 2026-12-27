@@ -4,6 +4,15 @@ Usage : savoir ce qui a changé sur le site, pourquoi, et où on en est.
 
 # Historique des changements du site « Carte des compétences »
 
+## 2026-12-27 : version texte du site pour les IA
+
+Statut : fait, testé en local, mis en ligne avec l'accord de Léon.
+
+- Pourquoi : un GPT ne voyait presque rien du site, car le contenu est construit par du JavaScript et la page pèse 2,9 Mo.
+- Quoi : `texte_ia.py`, appelé par `build.py`, écrit le dossier `ia/` : une page d'accueil, une page courte par compétence et `carte-competences.txt` (tout en un fichier). Branches et ressources avec titre, auteurs, étape, date et lien Notion. Ni rapports personnels, ni niveaux de chacun. La mise à jour du lundi régénère aussi ce dossier.
+- Correction au passage : `liens-lus.json` désignait les ressources par un numéro qui se décale quand une fiche est ajoutée dans Notion (185 numéros décalés ce jour-là). Il utilise maintenant l'identifiant Notion. Contrôle : 147 critères sur 147 identiques à la version du 21.12.
+- Correction : un AR renommé dans Notion était sorti de ses deux branches (compétences 11 et 12), référence mise à jour dans `arbres.json`.
+
 ## 2026-12-20 : rapports personnels ouverts à tous, avec forces et compétences à renforcer
 
 Statut : fait et testé en local (Arthur, une personne sans niveaux, un faux ancien lien). Pas encore en ligne, en attente de l'accord de Léon.
