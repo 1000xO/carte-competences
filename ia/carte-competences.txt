@@ -2,7 +2,7 @@
 
 Les 14 compétences de l'équipe Sedniner (Team Academy), leurs branches et les ressources de l'équipe : lectures individuelles (LI), articles réflexifs (AR) et sessions de formation (SF). Une branche sans ressource est un trou à combler.
 
-Données Notion du 2026-12-27 09:32.
+Données Notion du 2026-12-28 12:49.
 
 ## Compétence 1 : Traitement de l’information et méthodologies de recherche
 
@@ -118,7 +118,7 @@ La comptabilité nationale et ses résultats, les fondamentaux de la politique m
 - Quand la BNS entre dans mon budget : comprendre l’impact du taux directeur et de l’inflation sur l’organisation d’un événement étudiant (article réflexif, par Abdulla Ahmadi, en cours, 2026-09-21) : https://chief-zinnia-fe9.notion.site/3e2f31e11ebc80d1b71cd2b7409e0f2f
 - SF économie et durabilité 2 (session de formation, responsables : Sonia Derouiche, avec Spahijaj Egzon, suivie, 2026-11-03) : https://chief-zinnia-fe9.notion.site/3ecf31e11ebc8056bdc4f9f6bb99881f
 - Le contexte actuel de l’Argentine de Milei (lecture individuelle, par Loïc Matteo Favre, en cours, 2026-11-30) : https://chief-zinnia-fe9.notion.site/428f31e11ebc804d9c64e4bc66fa9ecd
-- Le Valais s’est-il appauvri du jour au lendemain ? Ce que la révision du PIB change (ou pas) pour PimpMyTable Annonce de l'AR (article réflexif, par Lionel Formaz, en cours, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80f78a4dd9a89e6d58e9
+- Le Valais s’est-il appauvri du jour au lendemain ? Ce que la révision du PIB change (ou pas) pour PimpMyTable Annonce de l'AR (article réflexif, par Lionel Formaz, validée, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80f78a4dd9a89e6d58e9
 - Why did I stop buying Bitcoin? (article réflexif, par Léon Besse, validée, 2026-11-15) : https://chief-zinnia-fe9.notion.site/419f31e11ebc80d5b90ce18b9c7e4d76
 
 ### Limites de la croissance
@@ -227,7 +227,7 @@ Donner un cadre et des objectifs motivants à l'équipe, puis gérer les conflit
 - Glasl - Le modèle de la désescalade des conflits (lecture individuelle, par Loïc Matteo Favre, annoncée ou à venir, 2026-10-13) : https://chief-zinnia-fe9.notion.site/3f8f31e11ebc8084b691d22a3ebf3eb7
 - From Project Manager to Leader: Learning to Support Your Team Without Mothering Them (article réflexif, par Sonia Derouiche, validée, 2026-09-16) : https://chief-zinnia-fe9.notion.site/3ddf31e11ebc80ba9781e7d6c7038610
 - Comment lutter contre l’ingérence ? (article réflexif, par Loïc Matteo Favre, validée, 2026-09-17) : https://chief-zinnia-fe9.notion.site/3def31e11ebc80c39312d065ad0c74da
-- La gestion des conflits entre théorie et terrain (article réflexif, par Loïc Matteo Favre, annoncée ou à venir, 2026-11-10) : https://chief-zinnia-fe9.notion.site/414f31e11ebc809bae55eaf7628739a3
+- La gestion des conflits entre théorie et terrain (article réflexif, par Loïc Matteo Favre, validée, 2026-11-10) : https://chief-zinnia-fe9.notion.site/414f31e11ebc809bae55eaf7628739a3
 
 ### Piloter et rendre compte
 
@@ -857,7 +857,7 @@ Gérer les tensions et les conflits, et tenir l'équipe dans les phases de crise
 
 - Crucial Conversations – Joseph Grenny (lecture individuelle, par Noa Reynard, validée, 2026-01-21) : https://chief-zinnia-fe9.notion.site/2eff31e11ebc80529c9af28d487c4f1f
 - Quel est le rôle du chef de projet dans la gestion d'un conflit interpersonnel entre deux membres d'une équipe ? (article réflexif, par Lionel Formaz, validée, 2026-09-15) : https://chief-zinnia-fe9.notion.site/3dcf31e11ebc801d9d1ee515d2008b08
-- La gestion des conflits entre théorie et terrain (article réflexif, par Loïc Matteo Favre, annoncée ou à venir, 2026-11-10) : https://chief-zinnia-fe9.notion.site/414f31e11ebc809bae55eaf7628739a3
+- La gestion des conflits entre théorie et terrain (article réflexif, par Loïc Matteo Favre, validée, 2026-11-10) : https://chief-zinnia-fe9.notion.site/414f31e11ebc809bae55eaf7628739a3
 
 ### Culture de dialogue
 
